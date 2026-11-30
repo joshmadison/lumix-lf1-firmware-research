@@ -2,7 +2,7 @@
 
 Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
-**Source:** DMC-LF1 Service Manual DSC1306020CE. Page-cited. **[C]** confirmed from the LF1 manual. This resolves the Phase-5B service-mode unknowns with **LF1-specific** documentation (no cross-model guessing).
+**Source:** DMC-LF1 Service Manual DSC1306020CE. Page-cited. **[C]** confirmed from the LF1 manual. This resolves the earlier service-mode questions with **LF1-specific** documentation (no cross-model guessing).
 
 ## A. Documented service-mode entries (LF1-specific, CONFIRMED)
 All require a **fully charged battery** (built-in memory; card only where noted). Mode dial to **P**.

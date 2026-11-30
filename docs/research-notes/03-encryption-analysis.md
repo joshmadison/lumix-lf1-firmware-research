@@ -2,7 +2,7 @@
 
 Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
-> **Phase-5E correction (see `findings/27`):** TZ40 comparison (assuming an all-0xFF decoded input): **ECB excluded** (unique blocks), **raw MT19937 excluded** (untwister 0/200). These exclusions apply to the tested sample and assumptions. CBC and AES remain hypotheses for LF1.
+> **Correction:** TZ40 comparison (assuming an all-0xFF decoded input): **ECB excluded** (unique blocks), **raw MT19937 excluded** (untwister 0/200). These exclusions apply to the tested sample and assumptions. CBC and AES remain hypotheses for LF1.
 
 
 **Confidence: STRONGLY SUPPORTED — but NOT PROVEN.** Only successful decryption would prove it.

@@ -5,7 +5,7 @@ Research status and confidence labels are summarized in the [evidence baseline](
 **Region:** `ninsho_fc2` · **Confidence: CONFIRMED** (reproducible; `tools/dyc0_parse.py`, `tests/test_lf1.py`).
 
 ## Headline result
-`DYC0` is a **raster grayscale bitmap image**, **not** a color/gamma/LUT table. Specifically a **240×320, 8-bit, single-plane (luma) photographic image** — a studio head-and-shoulders portrait of a person — followed by `0xFF` padding. **This overturns the Phase-2 hypothesis** that the region held "candidate tone/gamma curves": those apparent "monotonic ramps" were ordinary image scanlines (smooth skin/background gradients). It is a clean example of *mathematical resemblance ≠ semantics*.
+`DYC0` is a **raster grayscale bitmap image**, **not** a color/gamma/LUT table. Specifically a **240×320, 8-bit, single-plane (luma) photographic image** — a studio head-and-shoulders portrait of a person — followed by `0xFF` padding. **This overturns the earlier hypothesis** that the region held "candidate tone/gamma curves": those apparent "monotonic ramps" were ordinary image scanlines (smooth skin/background gradients). It is a clean example of *mathematical resemblance ≠ semantics*.
 
 ## Binary structure (byte-exact, CONFIRMED)
 | Offset | Field | Value | Meaning |
@@ -29,14 +29,14 @@ Research status and confidence labels are summarized in the [evidence baseline](
 - Dimensions 320×240 (QVGA), 8-bit grayscale, single plane.
 - Full tonal range: all 256 levels present; min 0, max 255, mean ≈ 152.8; broad histogram peaking ~208–212 (bright background) — **consistent with a natural photograph**, not a synthetic pattern or a function table.
 - Image SHA-256: `b393559d57a19a79411eb384072d0554cd7e04e38e638691a9698a8f94eb7e5a`.
-- As stored, the subject is rotated 90°; a −90° rotation shows an upright portrait. Renders: `findings/plots/dyc0_*.png`.
+- As stored, the subject is rotated 90°; a −90° rotation shows an upright portrait. Renders are generated locally by the DYC0 tooling.
 
 ## What it is (INFERRED, not identity-resolved)
 A **stored sample/demo/reference photograph** embedded in firmware. The containing region is named `ninsho` (認証 = certification/authentication), so plausible roles are a **factory/QA reference image, an in-store demo-playback image, or a certification sample**. The specific person is **not identified and will not be** (privacy); no reverse image search was performed. This does not affect the technical conclusion.
 
 ## Why this matters for the project
 - **Negative result for the color goal:** the single substantial *plaintext* region in the whole firmware contains **no image-processing data**. The location of any LF1 rendering tables remains unresolved.
-- **Method:** the Phase-2 "curve" reading came from a heuristic that split rows on non-printable bytes; proper structural analysis (autocorrelation + 2D render) corrected it.
+- **Method:** the earlier "curve" reading came from a heuristic that split rows on non-printable bytes; proper structural analysis (autocorrelation + 2D render) corrected it.
 
 ## Evidence summary
 | Claim | Status |

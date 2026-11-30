@@ -2,7 +2,7 @@
 
 Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
-**Phase 6A · 2026-11-29 · working, tested software**
+**2026-11-29**
 
 Confidence: [C]=confirmed/working here · prototype = host-side, not yet LF1-native.
 

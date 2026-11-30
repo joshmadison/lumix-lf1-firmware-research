@@ -1,6 +1,6 @@
 # 00 - Consolidated research baseline
 
-Reviewed: 2026-11-30, Phase 6A increment 3. This is the current interpretation of the recorded evidence; historical findings retain experiment details. [C] = directly verified for the named model/tool, [S] = strongly supported, [H] = hypothesis, [EXT] = external result.
+Reviewed: 2026-11-30. This is the current interpretation of the recorded evidence; historical findings retain experiment details. [C] = directly verified for the named model/tool, [S] = strongly supported, [H] = hypothesis, [EXT] = external result.
 
 | Topic | Current conclusion | Evidence |
 |---|---|---|
@@ -17,7 +17,7 @@ Reviewed: 2026-11-30, Phase 6A increment 3. This is the current interpretation o
 | Device evidence | Service manual documents setup/calibration ROM BACKUP, no program/key read procedure. Missing documentation does not prove absence of an interface | [Service manual review](24-lf1-service-modes.md), [device measurements](34-firmware-access-and-comparison.md#device-observations) |
 | TZ40 probes | Container twin validated; ECB and raw sequential MT19937 negatives apply to the tested TZ40 sample/assumptions, not automatically to LF1 | [Probe scope](03-encryption-analysis.md) |
 | TZ6 resources | Readable after reference decryption; distributed image was stream-encrypted. UTF-16LE strings and OSD directory are TZ6 formats, LF1 layouts unknown | [TZ6 formats](32-resource-explorer.md) |
-| Tooling | First reference implementations for all seven Phase-6A priorities present; no LF1-native execution, color-table mapping or deployable patch established | [Prototype results](33-filmsim-and-patch-architecture.md) |
+| Tooling | First reference implementations for all seven analysis-and-prototype priorities present; no LF1-native execution, color-table mapping or deployable patch established | [Prototype results](33-filmsim-and-patch-architecture.md) |
 | Digest mismatch classifier | An earlier shifted extraction produced spurious mismatch classifications. The corrected tool uses `unexplained-mismatch` | [Correction](32-resource-explorer.md) |
 
 Historical research-workspace verification: 62 discovered tests, 61 pass, one sandbox hardlink skip, zero errors or failures on bundled Python 3.12.14 with the TZ6 reference enabled.

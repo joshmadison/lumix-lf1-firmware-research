@@ -11,9 +11,9 @@ The LF1’s 72 MHz reference oscillator is documented. Its core clock and proces
 Native JPEG changes and a new on-camera UI remain undemonstrated. Access to validated LF1 program code is the immediate research milestone. Installation and preservation of stock behavior would require additional evidence.
 
 ## Sources
-LF1 Advanced manual VQT5A33 p135-136 (Color Mode, i.Resolution, i.Exposure); LF1 service manual DSC1306020CE (ROM BACKUP, adjustments); community Lumix FS50 EEPROM dump + Panasonic adjustment-backup references (editable flags/calibration, side effect); project `findings/12,17,23,24`.
+LF1 Advanced manual VQT5A33 p135-136 (Color Mode, i.Resolution, i.Exposure); LF1 service manual DSC1306020CE (ROM BACKUP, adjustments); community Lumix FS50 EEPROM dump + Panasonic adjustment-backup references (editable flags/calibration, side effect); project `research note 12,17,23,24`.
 
-## Phase-5E refinement — three distinct conclusions (do not conflate)
+## Refinement — three distinct conclusions (do not conflate)
 1. **No documented *native* customization mechanism** — TRUE (LF1 `[Color Mode]`=5 fixed presets, p136; no native film-sim/LUT/UI surface).
 2. **No *currently demonstrated* implementation route** — TRUE, but concrete templates exist: an offline break on the 2009 ancestor (TZ6/MT19937, reproduced here) and a documented decrypted-RAM read on a modern sibling (G97). Neither demonstrated *on the LF1*.
 3. **Technical impossibility** — NOT established; evidence argues against it (family not inherently device-locked; container understood; device read-path template exists).

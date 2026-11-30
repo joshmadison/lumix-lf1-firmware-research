@@ -4,13 +4,13 @@
 
 Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
-**Phase 6A · 2026-11-29 · working software**
+**2026-11-29**
 
 Confidence: [C]=confirmed here · [S]=strongly supported · [H]=hypothesis.
 
 ## 1. Reproducible MN10300 toolchain [C]
 Built **binutils 2.42 with `--target=mn10300-elf`** in the project container:
-`mn10300-elf-objdump` reports `supported architectures: mn10300 am33 am33-2`, BFD target `elf32-mn10300`. Build is scripted and reproducible: **`env/build_binutils_mn10300.sh`** (fetches GNU source, configures, builds with docs stubbed, installs objdump/nm/readelf). This fills the gap identified in findings/28–29: no stock decompiler covers MN10300; the GNU toolchain provides a validated disassembly path.
+`mn10300-elf-objdump` reports `supported architectures: mn10300 am33 am33-2`, BFD target `elf32-mn10300`. Build is scripted and reproducible: **`env/build_binutils_mn10300.sh`** (fetches GNU source, configures, builds with docs stubbed, installs objdump/nm/readelf). This fills the gap identified in research note 28–29: no stock decompiler covers MN10300; the GNU toolchain provides a validated disassembly path.
 
 Self-test: four `0xCB` bytes → `nop nop nop nop` (correct).
 
@@ -19,10 +19,10 @@ Disassembling the decrypted TZ6 `boot` partition as raw `mn10300` yields coheren
 - Stack setup: `mov …,a0` → `mov a0,sp`.
 - A run of MMIO register writes (`movhu d0,(0x9c01501c)`, `(0x9c00c062)`, …) into the **`0x9c00_xxxx` on-chip peripheral space** of the MN103 — i.e. clock/pin/controller initialisation.
 
-This is the first **confirmed MN10300 instruction-level read** of real Panasonic camera firmware in this project, and independently corroborates the MN103S identification (findings/29–30).
+This is the first **confirmed MN10300 instruction-level read** of real Panasonic camera firmware in this project, and independently corroborates the MN103S identification (research note 29–30).
 
 ## 3. Function identification — TZ6 `program` partition [S, estimates]
-Tool: **`tools/mn10300_funcid.py`** (code/data segmentation by windowed decode-validity, then prologue/epilogue counting). Dataset: `findings/data/tz6_program_funcid.json`.
+Tool: **`tools/mn10300_funcid.py`** (code/data segmentation by windowed decode-validity, then prologue/epilogue counting). Dataset: `tz6_program_funcid.json`.
 
 Results on `program` (4.5 MiB, disassembled at VMA 0x10000):
 - **Decode validity 90.8%** of instructions valid MN10300 → the partition is overwhelmingly code (as expected for the µITRON firmware body).

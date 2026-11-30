@@ -4,19 +4,19 @@
 
 Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
-**Phase 6A · 2026-11-29**
+**2026-11-29**
 
 Confidence: [C]=confirmed here · [S]=strongly supported · [H]=hypothesis · [EXT]=external.
 
 ## Architecture hypotheses
-Earlier phases flagged the LF1 ISA as "unconfirmed; MN10300 emulator may or may not apply." Phase-6A evidence sharpens this into a concrete, evidence-based model:
+Earlier analysis flagged the LF1 ISA as "unconfirmed; MN10300 emulator may or may not apply." Later evidence sharpens this into a concrete, evidence-based model:
 
 1. **The Venus Engine lineage is MN103/MN103S-based.** Public reference states the Venus Engine "is based on the Panasonic MN103/MN103S" and derives from UniPhier products. [EXT]
-2. **The 2009 reference (TZ6) is confirmed MN103S + µITRON** — from *decrypted* code: the `boot` partition is the "Bootloader MN103S", the `program` partition runs µITRON, and the program carries a `µITRON "Copyright (c) 2000-2008"` banner (reproduced independently — findings/30). [C on TZ6]
-3. **The TZ40 table contains a module named `armcode`.** Its module table contains BOTH a main `program` module AND a dedicated **`armcode`** module (4 MiB, encrypted) — independently parsed (findings/30). The name suggests an ARM component. The main core ISA and the role and placement of any ARM component remain hypotheses.
+2. **The 2009 reference (TZ6) is confirmed MN103S + µITRON** — from *decrypted* code: the `boot` partition is the "Bootloader MN103S", the `program` partition runs µITRON, and the program carries a `µITRON "Copyright (c) 2000-2008"` banner (reproduced independently — research note 30). [C on TZ6]
+3. **The TZ40 table contains a module named `armcode`.** Its module table contains BOTH a main `program` module AND a dedicated **`armcode`** module (4 MiB, encrypted) — independently parsed (research note 30). The name suggests an ARM component. The main core ISA and the role and placement of any ARM component remain hypotheses.
 4. **Net for the LF1:** the main image-processing firmware is **most likely MN10300-family** (MN103S lineage), with an **ARM subsystem** alongside. Neither is yet confirmed *on the LF1 binary itself* (its `program`/`armcode` equivalents are encrypted). **[H for LF1 — leading hypothesis, not proof]**
 
-**Consequence:** the Phase-4 **MN10300/AM33 emulator remains a reference substrate** for testing the main-core hypothesis — it is *not* superseded by ARM. ARM tooling is additive, for the subsystem and for ARM reference firmware.
+**Consequence:** the **MN10300/AM33 emulator remains a reference substrate** for testing the main-core hypothesis — it is *not* superseded by ARM. ARM tooling is additive, for the subsystem and for ARM reference firmware.
 
 ## Toolchain reality (measured, not assumed)
 Measured in the container this session:
@@ -35,7 +35,7 @@ The GNU disassembler and simulator were validated on reference inputs. Community
 ## Environment plan (`env/`)
 Reproducible, project-local, no system-wide changes to the owner's machine:
 - `env/setup_re_env.sh` — pins Capstone, numpy, pillow, binwalk in the container; documents the Ghidra-headless invocation for ARM blobs.
-- `env/build_binutils_mn10300.sh` — builds `binutils --target=mn10300-elf` (objdump/ld) for MN10300 disassembly (planned next increment; mirrors the Phase-4 approach that already compiled the gdb-sim). Produces `objdump` capable of `-b binary -m mn10300`.
+- `env/build_binutils_mn10300.sh` — builds `binutils --target=mn10300-elf` (objdump/ld) for MN10300 disassembly (mirrors the approach that compiled the gdb-sim). Produces `objdump` capable of `-b binary -m mn10300`.
 - Existing `env/build_emulator.sh` — MN10300/AM33 gdb-sim (unchanged).
 - Ghidra: run **headless** against extracted ARM modules only; using the reference environment.
 

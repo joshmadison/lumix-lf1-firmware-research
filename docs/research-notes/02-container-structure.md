@@ -2,7 +2,7 @@
 
 Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
-> **Phase-5E correction (see `findings/27`):** `word8`/`0x20`=4 is a **generation-wide constant** (FT5/TS5/TZ40), not an LF1 selector; `0x024` is a **BCD build stamp** (LF1 V1.2 = 03-28 14:19); the 64-byte block @0x220 is a **build-varying field of unknown function**. Validated vs public TZ40_V13.bin.
+> **Correction:** `word8`/`0x20`=4 is a **generation-wide constant** (FT5/TS5/TZ40), not an LF1 selector; `0x024` is a **BCD build stamp** (LF1 V1.2 = 03-28 14:19); the 64-byte block @0x220 is a **build-varying field of unknown function**. Validated vs public TZ40_V13.bin.
 
 
 **Confidence: CONFIRMED** (direct parse of the LF1 image, this study)

@@ -2,14 +2,14 @@
 
 Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
-**Phase 6A · 2026-11-29 · independent analysis of publicly/legitimately accessible firmware**
+**2026-11-29 · independent analysis of publicly / legitimately accessible firmware**
 
 Confidence: [C]=confirmed here · [S]=strongly supported · [H]=hypothesis · [EXT]=external.
-Tooling: `tools/ref_fw_analyze.py` (generation-aware). Datasets: `findings/data/tz6_reference_map.json`, `tz40_reference_map.json`.
+Tooling: `tools/ref_fw_analyze.py` (generation-aware). Datasets: `tz6_reference_map.json`, `tz40_reference_map.json`.
 
 Two reference images were analysed independently (own parser, not the third-party repo's code):
 - **TZ6 (2009, decrypted)** — `TZ6__130_DECRYPTED.bin`, 9,831,936 B. This is the readable TZ6 reference image. MN103S + µITRON generation.
-- **TZ40 (2013, encrypted)** — `TZ40_V13.bin`, 104,830,464 B, public Panasonic download. Confirmed field-for-field **LF1 container twin** (Phase 5E).
+- **TZ40 (2013, encrypted)** — `TZ40_V13.bin`, 104,830,464 B, public Panasonic download. Confirmed field-for-field **LF1 container twin**.
 
 ## 1. Container integrity differs BY GENERATION (reproduced)
 | | Integrity @0x40 | Verified |
@@ -54,7 +54,7 @@ Two reference images were analysed independently (own parser, not the third-part
 - Model banner at `program+0xFF00`: `Panasonic … DMC-TZ6 … _PANA … PANA`.
 - µITRON RTOS banner near `program+0x21BC4A`: `… 2.4 Copyright (c) 2000-2008 by …`.
 - Load address `0x0010000` (flash), consistent with the partition table's flash column.
-- This is the disassembly target for firmware-loading / HAL study — **initial disassembly completed in findings/31; runtime entry/base still unresolved** (findings/29), since no stock decompiler covers MN10300.
+- This is the disassembly target for firmware-loading / HAL study — **initial disassembly completed in research note 31; runtime entry/base still unresolved** (research note 29), since no stock decompiler covers MN10300.
 
 ## 5. What is reusable vs model-specific
 - **Reusable across the family [S]:** UPD container concept; module-table + per-module load addresses; the `boot`/`program`/`eep_*`/`osdover`/`osddata`/`history` role set. UTF-16LE text, the offset-table resource bundle and µITRON are TZ6 reference results.

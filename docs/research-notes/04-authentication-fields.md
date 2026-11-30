@@ -2,7 +2,7 @@
 
 Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
-> **Phase-5E correction (see `findings/27`):** The 16-byte field is **`param`** (candidate IV/nonce/salt/wrapped-key), **not a confirmed AES IV** (FT5 twin's ~16k brute force negative). Entry: digest(32)+param(16)+zeros(16). LF1 `eep_net` is CLEAR (flags 2); the TZ40/FT5 comparison involved protected entries and a hypothesized all-0xFF decoded input.
+> **Correction:** The 16-byte field is **`param`** (candidate IV/nonce/salt/wrapped-key), **not a confirmed AES IV** (FT5 twin's ~16k brute force negative). Entry: digest(32)+param(16)+zeros(16). LF1 `eep_net` is CLEAR (flags 2); the TZ40/FT5 comparison involved protected entries and a hypothesized all-0xFF decoded input.
 
 
 ## A. Region digest and parameter fields
