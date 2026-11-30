@@ -1,0 +1,50 @@
+# ---- NEVER COMMIT: firmware & device-specific data (see CONTRIBUTING.md) ----
+# Firmware images / update files of any kind
+*.bin
+*.fir
+*.upd
+firmware/
+reference/
+# Panasonic ROM-BACKUP exports (calibration / user setup) and camera logs
+# (data only — NOT the analyzer tool tools/rombackup_analyze.py)
+[A-Z][A-Z0-9]*F.TXT
+[A-Z][A-Z0-9]*U.TXT
+*rombackup*.json
+*rombackup*.csv
+*_usb_*.txt
+develop.bin
+histlog.bin
+userlog.bin
+# Raw captures / dumps
+*.dump
+*.raw
+
+# ---- build artifacts & caches ----
+__pycache__/
+*.pyc
+*.pyo
+*.so
+*.dll
+*.o
+*.a
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# ---- toolchains that must not be vendored ----
+ghidra*/
+binutils*/
+*-tools/bin/
+
+# ---- editor / OS noise ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ---- explicitly KEEP synthetic test fixtures (they are fake, safe data) ----
+!tests/fixtures_synthetic/
+!tests/fixtures_synthetic/*

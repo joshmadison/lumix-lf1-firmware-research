@@ -1,0 +1,8 @@
+# Core dependencies for the tooling in this repo.
+# The container/resource parsers use only the Python standard library.
+# These are needed for the film-simulation engine and demo rendering:
+numpy>=1.24
+pillow>=10.0
+
+# Optional: ARM disassembly in some analysis paths (not required for the test suite).
+# capstone>=5.0
