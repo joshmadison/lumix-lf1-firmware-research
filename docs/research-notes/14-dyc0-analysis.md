@@ -1,6 +1,6 @@
 # 14 — DYC0 Region: Full Analysis (RESOLVED)
 
-**Reviewed: 2026-11-30 (Phase 6A, increment 3).** Current project state: LF1 decryption is unresolved (FC-5.2 unmet). Cipher, key location, `param` semantics, LF1 ISA and signature enforcement remain unconfirmed. Failed candidates exclude only tested combinations; TZ40 cipher probes do not prove the LF1 cipher. TZ6 formats and patch demonstrations are reference results, not LF1-native capabilities. See [current baseline](00-CONSOLIDATED-BASELINE.md) and [index](../README.md). Historical proposals below are superseded wherever they conflict with that baseline; no camera action is authorized by this document.
+Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
 **Region:** `ninsho_fc2` · **Confidence: CONFIRMED** (reproducible; `tools/dyc0_parse.py`, `tests/test_lf1.py`).
 
@@ -35,23 +35,26 @@
 A **stored sample/demo/reference photograph** embedded in firmware. The containing region is named `ninsho` (認証 = certification/authentication), so plausible roles are a **factory/QA reference image, an in-store demo-playback image, or a certification sample**. The specific person is **not identified and will not be** (privacy); no reverse image search was performed. This does not affect the technical conclusion.
 
 ## Why this matters for the project
-- **Negative result for the color goal:** the single substantial *plaintext* region in the whole firmware contains **no image-processing data**. Every color/gamma/Photo-Style/LUT table lives in the **encrypted** `program`/`armcode`/resource regions. ⇒ **No part of the rendering pipeline is accessible without decryption.** (See `findings/16`.)
-- **Methodology win:** the Phase-2 "curve" reading came from a heuristic that split rows on non-printable bytes; proper structural analysis (autocorrelation + 2D render) corrected it. Logged in `AI_QUIRKS.md`.
+- **Negative result for the color goal:** the single substantial *plaintext* region in the whole firmware contains **no image-processing data**. The location of any LF1 rendering tables remains unresolved.
+- **Method:** the Phase-2 "curve" reading came from a heuristic that split rows on non-printable bytes; proper structural analysis (autocorrelation + 2D render) corrected it.
 
-## Distinguishing confirmed vs resemblance (as requested)
+## Evidence summary
 | Claim | Status |
 |---|---|
 | 320×240, 8-bit, single-plane raster; 0xFF padding; header dims/offsets | **CONFIRMED** (byte-exact + autocorrelation + render + tests) |
 | It is a natural photographic portrait | **CONFIRMED** (visual + full-range histogram) |
 | Its role is demo/QA/certification sample | **INFERRED** (region name + content; not proven) |
 | Header words at 0x04 (256) and 0x08 (3) meanings | **UNKNOWN** (candidates only) |
-| Any connection to the JPEG/film-sim pipeline | **DISPROVEN** (it is picture data, not processing data) |
+| Interpretation as a color or tone table | **EXCLUDED** by the raster layout |
 
 ## Reproduce
+
+Put a locally obtained LF1 update in the ignored input directory and create a private output directory before running the parser.
+
 ```
 python3 -I tools/dyc0_parse.py firmware/original/LF1__V12.bin \
-  --out-json findings/data/dyc0_metadata.json \
-  --out-raw  findings/data/dyc0_plane_240x320_gray8.raw
+  --out-json private/dyc0_metadata.json \
+  --out-raw  private/dyc0_plane_240x320_gray8.raw
 python3 -I -m unittest discover -s tests
 ```
-Datasets: `findings/data/dyc0_metadata.json`, `dyc0_plane_240x320_gray8.raw`; plots in `findings/plots/`.
+Keep the extracted raster private. The note publishes its structure and checksum.

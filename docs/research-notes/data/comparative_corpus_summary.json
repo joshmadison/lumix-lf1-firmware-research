@@ -1,0 +1,321 @@
+{
+  "payload_count": 13,
+  "module_count": 241,
+  "verified_lf1_protected_digest_matches": 0,
+  "images": [
+    {
+      "format": "UPD 92-byte directory",
+      "bytes": 30118912,
+      "payload_sha256": "f0adea71f51a4784d5eb40a75229b37120b1a215ac3273bec1fcb0c8ae9e21ff",
+      "module_count": 24,
+      "sources": [
+        {
+          "model": "LF1",
+          "version": "1.2",
+          "artifact_sha256": "f0adea71f51a4784d5eb40a75229b37120b1a215ac3273bec1fcb0c8ae9e21ff",
+          "artifact_bytes": 30118912,
+          "member": null
+        },
+        {
+          "model": "LF1",
+          "version": "1.2",
+          "artifact_sha256": "b38a06436cee57f0106b9c8bd27abb270cdf2e7430aec131cbe14a93c6bdc89c",
+          "artifact_bytes": 29591320,
+          "member": "LF1__V12.bin"
+        },
+        {
+          "model": "LF1",
+          "version": "1.2",
+          "artifact_sha256": "e668bb493906f9107378597562fd048ab46dfdf346a1c102170c0479b7321645",
+          "artifact_bytes": 29433265,
+          "member": "LF1__V12.bin"
+        }
+      ],
+      "flag_2_count": 8,
+      "opedata": {
+        "size": 163840,
+        "flags": 3,
+        "declared_sha256": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored_sha256": "21727d7e46946d286a97827ac4dc68836b286eb998feed47f57314641b12a25f"
+      }
+    },
+    {
+      "format": "UPD 92-byte directory",
+      "bytes": 30118912,
+      "payload_sha256": "503eac3111b1ea0a441b7e65e62d91e388d2462185f536db97ab1916b0fcd6e2",
+      "module_count": 24,
+      "sources": [
+        {
+          "model": "LF1",
+          "version": "1.1",
+          "artifact_sha256": "587652b5c70ccc98638a489562c5f6e12ecb3b1350447598f2e52fc56aad50c4",
+          "artifact_bytes": 29591288,
+          "member": "LF1__V11.bin"
+        },
+        {
+          "model": "LF1",
+          "version": "1.1",
+          "artifact_sha256": "587652b5c70ccc98638a489562c5f6e12ecb3b1350447598f2e52fc56aad50c4",
+          "artifact_bytes": 29591288,
+          "member": "LF1__V11.bin"
+        },
+        {
+          "model": "LF1",
+          "version": "1.1",
+          "artifact_sha256": "503eac3111b1ea0a441b7e65e62d91e388d2462185f536db97ab1916b0fcd6e2",
+          "artifact_bytes": 30118912,
+          "member": null
+        }
+      ],
+      "flag_2_count": 8,
+      "opedata": {
+        "size": 163840,
+        "flags": 3,
+        "declared_sha256": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored_sha256": "d6be98b8be0cc61d1b5b88b2f65a7ac766f63253172c3527e494dafb0318bffb"
+      }
+    },
+    {
+      "format": "UPD 92-byte directory",
+      "bytes": 37639168,
+      "payload_sha256": "fbc51b27e38008b9aef0146b55d1683035c86c076d1890ed44af232c70309cb2",
+      "module_count": 23,
+      "sources": [
+        {
+          "model": "TZ30",
+          "version": "1.2",
+          "artifact_sha256": "352b3ab6607b72a1985feb36ae9ef9751b7717d04f5f5a8f2740019aa83de37f",
+          "artifact_bytes": 24874020,
+          "member": "TZ30_V12.bin"
+        },
+        {
+          "model": "TZ30",
+          "version": "1.2",
+          "artifact_sha256": "fbc51b27e38008b9aef0146b55d1683035c86c076d1890ed44af232c70309cb2",
+          "artifact_bytes": 37639168,
+          "member": null
+        }
+      ],
+      "flag_2_count": 8,
+      "opedata": {
+        "size": 163840,
+        "flags": 3,
+        "declared_sha256": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored_sha256": "356153b035481e9b5c1ea98e31b37a684f161fe1f3125cf0cab99327a92b3a68"
+      }
+    },
+    {
+      "format": "TZ6 legacy 24-byte directory",
+      "bytes": 9831936,
+      "payload_sha256": "a9f2e39b0e41808371c29289dd5042d96423c960fca9e2ab0e2294141c243265",
+      "module_count": 10,
+      "sources": [
+        {
+          "model": "TZ6",
+          "version": "1.30",
+          "artifact_sha256": "a9f2e39b0e41808371c29289dd5042d96423c960fca9e2ab0e2294141c243265",
+          "artifact_bytes": 9831936,
+          "member": null
+        },
+        {
+          "model": "TZ6",
+          "version": "1.30",
+          "artifact_sha256": "a9f2e39b0e41808371c29289dd5042d96423c960fca9e2ab0e2294141c243265",
+          "artifact_bytes": 9831936,
+          "member": null
+        }
+      ]
+    },
+    {
+      "format": "UPD 92-byte directory",
+      "bytes": 46531584,
+      "payload_sha256": "c96dc4a5e8cfe49442b4f56b0fa5485e28d7bbe931a33241a24ec576c59011c9",
+      "module_count": 20,
+      "sources": [
+        {
+          "model": "SZ5",
+          "version": "1.2",
+          "artifact_sha256": "247c00b2696e947043a2960a5392bb5442420d5f9955f53e4e2f01e438e77644",
+          "artifact_bytes": 30881256,
+          "member": "SZ5__V12.bin"
+        }
+      ],
+      "flag_2_count": 4,
+      "opedata": {
+        "size": 163840,
+        "flags": 3,
+        "declared_sha256": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored_sha256": "3e3cbd961f2a5af18f328dec0bf04376280d5c92e412df7d41b3b28377a90b36"
+      }
+    },
+    {
+      "format": "UPD 92-byte directory",
+      "bytes": 32617984,
+      "payload_sha256": "02da3cba928eebf9c15728250ee4e5eb86e222e9aeffaae0156ed99bfb786aa5",
+      "module_count": 26,
+      "sources": [
+        {
+          "model": "SZ9",
+          "version": "1.3",
+          "artifact_sha256": "3f96b5173f774fca32244085c12fc2c6cea116e04cbea186b2638891ccb6bcaa",
+          "artifact_bytes": 32481248,
+          "member": "SZ9__V13.bin"
+        }
+      ],
+      "flag_2_count": 5,
+      "opedata": {
+        "size": 131072,
+        "flags": 3,
+        "declared_sha256": "c0492b0e67ca6111509f17549e92f3ae0d6aeaf592e56e532f9ecff6aa081268",
+        "stored_sha256": "dd40fd8ad899c9f9634688541c43fb7520d9f8c0d59d9f9b4c79a12115442070"
+      }
+    },
+    {
+      "format": "UPD 92-byte directory",
+      "bytes": 104306176,
+      "payload_sha256": "e25be15bda93e92c9fde01860106ce78d31cc8fd04db7707a92056c5a1e771ad",
+      "module_count": 26,
+      "sources": [
+        {
+          "model": "FT5",
+          "version": "1.4",
+          "artifact_sha256": "a8c4845d53d1b94caffd5176de46fda24b830a5cee2ab27dcb5586890dbc641a",
+          "artifact_bytes": 102585640,
+          "member": "FT5__V14.bin"
+        },
+        {
+          "model": "TS5",
+          "version": "1.4",
+          "artifact_sha256": "ac55ce295122fbd386a7a24319caef1e589f9a04c989c5c0f1408e5d2d98b3af",
+          "artifact_bytes": 102585640,
+          "member": "TS5__V14.bin"
+        }
+      ],
+      "flag_2_count": 7,
+      "opedata": {
+        "size": 163840,
+        "flags": 3,
+        "declared_sha256": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored_sha256": "f46cb4ef0d1c413efa4c5ad2019dceecb7b06dd053c1292af458ef48d6a3c16a"
+      }
+    },
+    {
+      "format": "unidentified",
+      "bytes": 37880000,
+      "payload_sha256": "425e4ce3bb23f0ce5102cd9da08367971e9ebc49d0aa69ccb39327ec22439f78",
+      "module_count": 0,
+      "sources": [
+        {
+          "model": "TZ55",
+          "version": "1.2",
+          "artifact_sha256": "ac659c505882339de5b7d9bf843b59a89531268f6028f320d2b4c5341b893deb",
+          "artifact_bytes": 31373746,
+          "member": "TZ55_V12/CK35300.elf"
+        }
+      ]
+    },
+    {
+      "format": "unidentified",
+      "bytes": 37880000,
+      "payload_sha256": "7bc2e504461d516ee97500d20440b58734bba6d847600cc7274305ef249866a6",
+      "module_count": 0,
+      "sources": [
+        {
+          "model": "TZ55",
+          "version": "1.2",
+          "artifact_sha256": "ac659c505882339de5b7d9bf843b59a89531268f6028f320d2b4c5341b893deb",
+          "artifact_bytes": 31373746,
+          "member": "TZ55_V12/firmware/firmware.bin"
+        }
+      ]
+    },
+    {
+      "format": "UPD 92-byte directory",
+      "bytes": 29856768,
+      "payload_sha256": "674e61834f6ff00c875a23719692530c78d3aa12b9f726b121bff6406fb192b4",
+      "module_count": 24,
+      "sources": [
+        {
+          "model": "TZ37",
+          "version": "1.3",
+          "artifact_sha256": "90be8f3d3b2dca7b18971a5cc055a386636de85bc4c14ad82a6cac4ffbf371ce",
+          "artifact_bytes": 29460931,
+          "member": "TZ37_V13.bin"
+        }
+      ],
+      "flag_2_count": 6,
+      "opedata": {
+        "size": 163840,
+        "flags": 3,
+        "declared_sha256": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored_sha256": "738a92e83d575a10470e526642b23f930e9b4aa4af0f182e189780e301e785e3"
+      }
+    },
+    {
+      "format": "UPD 92-byte directory",
+      "bytes": 31085568,
+      "payload_sha256": "0b04a6a8d5c7c5159bfa44f9d129aa9ef3b4c18b72603fd3cfa6a626e831f46f",
+      "module_count": 20,
+      "sources": [
+        {
+          "model": "TZ27",
+          "version": "1.1",
+          "artifact_sha256": "0ddaf6422546b58e25385ed823c8318306092be170a3716d9ebb78604c00e762",
+          "artifact_bytes": 22889302,
+          "member": "TZ27_V11.bin"
+        }
+      ],
+      "flag_2_count": 5,
+      "opedata": {
+        "size": 163840,
+        "flags": 3,
+        "declared_sha256": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored_sha256": "a07180c5036dfab8a5d76516627b79635fc1321357674f9085cfd18e2a41525a"
+      }
+    },
+    {
+      "format": "UPD 92-byte directory",
+      "bytes": 32899584,
+      "payload_sha256": "08825fdf43a1458d80e9dfc7698f60117b553d8b20677488cfc38b06f9ef2c2f",
+      "module_count": 17,
+      "sources": [
+        {
+          "model": "SZ7",
+          "version": "1.1",
+          "artifact_sha256": "cedf1477baea94fec424769dedc9a6a11745bd17b0ef7afb54a199d9899b044c",
+          "artifact_bytes": 23844088,
+          "member": "SZ7__V11.bin"
+        }
+      ],
+      "flag_2_count": 5,
+      "opedata": {
+        "size": 163840,
+        "flags": 3,
+        "declared_sha256": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored_sha256": "1a38ac4c7c73e000559d438dd9f3f0c045d24658cf9027170549c9700ff8253c"
+      }
+    },
+    {
+      "format": "UPD 92-byte directory",
+      "bytes": 104830464,
+      "payload_sha256": "8e9c57067f228168ab9e703b7b069300dd1354f4a22b91c78867e6f4d733a6da",
+      "module_count": 27,
+      "sources": [
+        {
+          "model": "TZ40",
+          "version": "1.3",
+          "artifact_sha256": "0976b311560605c4d7cbb41e482d0aaf72c178683e9339624ab4d39f32754083",
+          "artifact_bytes": 103111432,
+          "member": "TZ40_V13.bin"
+        }
+      ],
+      "flag_2_count": 7,
+      "opedata": {
+        "size": 163840,
+        "flags": 3,
+        "declared_sha256": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored_sha256": "6bce29b42c7d172cea1471a7e1bcffd079b854e105f37cc94b1ce8ea38c4d9d2"
+      }
+    }
+  ]
+}

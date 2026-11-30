@@ -1,0 +1,630 @@
+{
+  "source": "User-supplied LF1__V11.exe after TousLesDrivers listing 38351",
+  "exe_sha256": "587652b5c70ccc98638a489562c5f6e12ecb3b1350447598f2e52fc56aad50c4",
+  "v11": {
+    "bytes": 30118912,
+    "sha256": "503eac3111b1ea0a441b7e65e62d91e388d2462185f536db97ab1916b0fcd6e2",
+    "model": "4c463100",
+    "body_crc32": "2f3c7aa5",
+    "entries": {
+      "boot": {
+        "offset": 3072,
+        "size": 32768,
+        "address": 0,
+        "flags": 3,
+        "digest": "12e7c2904a6dc242f38fe2c958fe9c1bab257d131d26b4fa44cb6afdf59c7721",
+        "parameter": "0bf55cc8c5e928dca6bf18e39ee303c5",
+        "stored_sha256": "2758ff50681a06fedf01b4ea3cf5511754425252e0e99c5c1152513fd73e9cbc"
+      },
+      "program": {
+        "offset": 35840,
+        "size": 6785024,
+        "address": 524288,
+        "flags": 3,
+        "digest": "09f96447430b3a6a8c6ff14120b2ac8d504533b438df4b27721da048ff3e5337",
+        "parameter": "3dfd23501ee867b735549db9511d10d7",
+        "stored_sha256": "f8de72be4a622e65edd7b5f2fb598545c164196ccf37d0bf34dde7bf8d2b0917"
+      },
+      "storage": {
+        "offset": 6820864,
+        "size": 0,
+        "address": 8519680,
+        "flags": 2,
+        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "postboot1": {
+        "offset": 6820864,
+        "size": 1175552,
+        "address": 8519680,
+        "flags": 3,
+        "digest": "56dd6883c4735d9ddb2ebed1671bcf56ff6ece566ed114be212407e0101e3e46",
+        "parameter": "e664a334c393f574e98c04ca8443652f",
+        "stored_sha256": "fe1ef1c43f39dac923d9cbfc25b50b5ba619930e3c3b777a62e7469125ac464c"
+      },
+      "postboot2": {
+        "offset": 7996416,
+        "size": 641024,
+        "address": 9695232,
+        "flags": 3,
+        "digest": "c00c9eeb85970eba0573ffb4054e7b4b352f0f2bad836608c03412d3b85aa280",
+        "parameter": "844a22409df1ebac5ba449fc69d4ae7d",
+        "stored_sha256": "3782dcef85c6043bb41bbb81f07a9dff8946acf122a82252feab2681d2af515b"
+      },
+      "postboot3": {
+        "offset": 8637440,
+        "size": 2048,
+        "address": 10336256,
+        "flags": 3,
+        "digest": "dbab365d87330cb360d064caccd04cb5090ae9f7c996596f24f67783e458694c",
+        "parameter": "40698d9efde45265ca7d940785f25bb2",
+        "stored_sha256": "66ef4033a7d593c68a183a37d2e73971bbab2ffef463dae2f667c538ead791bb"
+      },
+      "postboot4": {
+        "offset": 8639488,
+        "size": 358400,
+        "address": 10338304,
+        "flags": 3,
+        "digest": "857684ff363dc4a89b337270058b8e37ae023e70a75d0bf800f87393410ff038",
+        "parameter": "410f3d86569eb35ed2ff8e0f6941604c",
+        "stored_sha256": "20faff07863aadbc0662acecbc07d0d00b8f1127192b37d9c3a04d4b5fa284f0"
+      },
+      "postboot5": {
+        "offset": 8997888,
+        "size": 540672,
+        "address": 10696704,
+        "flags": 3,
+        "digest": "30b85c3454e0b567c14def3deda67610b8e787ebd196a3e169cd885ce3eed2c9",
+        "parameter": "c9b5f0cbc2fa5f2660d374a5ef30ea49",
+        "stored_sha256": "1e2ce61fc1844f9ce7e1e2d0d696a69fbf1fb1a3b3e50c4c2c2f7c891a62fab4"
+      },
+      "post_spare": {
+        "offset": 9538560,
+        "size": 428032,
+        "address": 11237376,
+        "flags": 2,
+        "digest": "cd41db177c6b9e70835dbb239449c9fafd2c09a52213ce4f66e0ca440af49d56",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "cd41db177c6b9e70835dbb239449c9fafd2c09a52213ce4f66e0ca440af49d56"
+      },
+      "armcode": {
+        "offset": 9966592,
+        "size": 4194304,
+        "address": 11665408,
+        "flags": 3,
+        "digest": "d2507a3b60d3dd9d8ad1e86d7ca19e2ba1f5465263f864b9fa9be832631ec892",
+        "parameter": "7d3d18e1847315dda729eb2473ead9c8",
+        "stored_sha256": "25f3005d8340c97ca883e50fe15b919af1b84e10477e865f099e8dde385fe567"
+      },
+      "eep_ow_a": {
+        "offset": 14160896,
+        "size": 8192,
+        "address": 15859712,
+        "flags": 3,
+        "digest": "305452606efc8b3231eefeb14fd78e0d0381f0414d68f69a09dc8ead73fb8d64",
+        "parameter": "1d7e2bc31762d8375ee907a58f671cc7",
+        "stored_sha256": "f861c90b2fe95e4b46e9d37ea299cf04899ac210142baf2b6b2b59ff716fd1d3"
+      },
+      "eep_ow_b": {
+        "offset": 14169088,
+        "size": 8192,
+        "address": 15990784,
+        "flags": 3,
+        "digest": "305452606efc8b3231eefeb14fd78e0d0381f0414d68f69a09dc8ead73fb8d64",
+        "parameter": "67ba53d96b3057089616a6b2b7590985",
+        "stored_sha256": "fc40f20a2324ee77c9184fa472a0126c9a2262d8c6c40f11f89e741a8d71fa6a"
+      },
+      "eep_adj": {
+        "offset": 14177280,
+        "size": 12288,
+        "address": 16121856,
+        "flags": 3,
+        "digest": "aae4e376608dd9cdc6cdee5b1435a6437c2b9cc928212eb8a37e17b599c590ad",
+        "parameter": "afcbb18379a3077236f77b0e14819fc7",
+        "stored_sha256": "642d0bf3ea5389fe971dfaca462e09e6b71f23dc7c6a95c5b426bf09d60dbd4e"
+      },
+      "eep_fix": {
+        "offset": 14189568,
+        "size": 20480,
+        "address": 16134144,
+        "flags": 3,
+        "digest": "50b4efa0e96bbe00cba45d965b58c3128db0dda4edcee247967b6647e7046d96",
+        "parameter": "057126e319e3b9a757b9713539955099",
+        "stored_sha256": "272f3f2b0c203718ea88d321088a0d60ee45ed83c9624e357a8dbc83422706be"
+      },
+      "history": {
+        "offset": 14210048,
+        "size": 131072,
+        "address": 16252928,
+        "flags": 2,
+        "digest": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471"
+      },
+      "opedata": {
+        "offset": 14341120,
+        "size": 163840,
+        "address": 16384000,
+        "flags": 3,
+        "digest": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "parameter": "a201c508b95e28c75d1f43a6865537b4",
+        "stored_sha256": "d6be98b8be0cc61d1b5b88b2f65a7ac766f63253172c3527e494dafb0318bffb"
+      },
+      "osdover": {
+        "offset": 14504960,
+        "size": 5505024,
+        "address": 16646144,
+        "flags": 3,
+        "digest": "cc838b2852574aba3eb7301a489f0d7b6a7c92864fc025d8e423d5e14f2306fd",
+        "parameter": "c46fa9c641476a7170d476fe04b9465c",
+        "stored_sha256": "7c65a1e2455e147cbb5ad40bf5991b28e02d6e2adc2722b44d115ca00666af0e"
+      },
+      "osddata": {
+        "offset": 20009984,
+        "size": 4161536,
+        "address": 22151168,
+        "flags": 3,
+        "digest": "515ba4e92c74b012e292de950542102e0e89b62c7e69d1cf23d70d2afd7e3ec6",
+        "parameter": "5cf347c8c53b331115ebc88a87bf7da7",
+        "stored_sha256": "30dc4bfd6547ca9b288e0b29cbd029f1819f88c47d80b9408848a55fba1d059a"
+      },
+      "packfile": {
+        "offset": 24171520,
+        "size": 5767168,
+        "address": 27262976,
+        "flags": 3,
+        "digest": "8038a765d8fb07c4d8fb63023849151147481ab5b2adb0679fa730d89b43d340",
+        "parameter": "0bf32ebfd1ec902fc1cc33f6cbf4a6de",
+        "stored_sha256": "e299a7ec95f655cc1601e5128e9a7201ab11031ec68b8ca1f1f26414ac1479a4"
+      },
+      "ninsho_fc1": {
+        "offset": 29938688,
+        "size": 16384,
+        "address": 34734080,
+        "flags": 2,
+        "digest": "d79e004d30972e265ea35b353385c1a2a93cc670d85dd164f5849129faae639d",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "d79e004d30972e265ea35b353385c1a2a93cc670d85dd164f5849129faae639d"
+      },
+      "ninsho_fc2": {
+        "offset": 29955072,
+        "size": 114688,
+        "address": 34865152,
+        "flags": 2,
+        "digest": "0fb19aef2e26fbb568abce93c300cb41b2754c6e309726c880fd11c2a1f7776d",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "0fb19aef2e26fbb568abce93c300cb41b2754c6e309726c880fd11c2a1f7776d"
+      },
+      "avchd_info": {
+        "offset": 30069760,
+        "size": 16384,
+        "address": 34996224,
+        "flags": 2,
+        "digest": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+      },
+      "eep_net_a": {
+        "offset": 30086144,
+        "size": 16384,
+        "address": 35127296,
+        "flags": 2,
+        "digest": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee"
+      },
+      "eep_net_b": {
+        "offset": 30102528,
+        "size": 16384,
+        "address": 35258368,
+        "flags": 2,
+        "digest": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee"
+      }
+    },
+    "revision_field_0x1c": "10011001",
+    "revision_field_copy_0x2bc": "10011001"
+  },
+  "v12": {
+    "bytes": 30118912,
+    "sha256": "f0adea71f51a4784d5eb40a75229b37120b1a215ac3273bec1fcb0c8ae9e21ff",
+    "model": "4c463100",
+    "body_crc32": "1ef0f0a5",
+    "entries": {
+      "boot": {
+        "offset": 3072,
+        "size": 32768,
+        "address": 0,
+        "flags": 3,
+        "digest": "12e7c2904a6dc242f38fe2c958fe9c1bab257d131d26b4fa44cb6afdf59c7721",
+        "parameter": "71da08b9e9258cbc26975d50e910813e",
+        "stored_sha256": "b1d750e74a767919703d5e0d417a0f3a45a56ab162eb86057a66ff1853029665"
+      },
+      "program": {
+        "offset": 35840,
+        "size": 6785024,
+        "address": 524288,
+        "flags": 3,
+        "digest": "eeaa1de5bfea2eedb3eafcb72b5278bc7bc01171f0416d7f6eec62cf6af6a488",
+        "parameter": "6646a71f356bea068fbc279d60573f22",
+        "stored_sha256": "39450f714c333bcde41404bc04b0af06f875d7c14aa79117dd98e92e261992af"
+      },
+      "storage": {
+        "offset": 6820864,
+        "size": 0,
+        "address": 8519680,
+        "flags": 2,
+        "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "postboot1": {
+        "offset": 6820864,
+        "size": 1175552,
+        "address": 8519680,
+        "flags": 3,
+        "digest": "85b268c935a14067d56a71bed9691ab7fa6e67311ea8c438f4fc3c035fcbfbc3",
+        "parameter": "f47428734f26c823691e9ac7780cb569",
+        "stored_sha256": "615fa0e7731d6b112b0c267d1e58bd7bab435dd2daf9c20fa2072f100b9fa154"
+      },
+      "postboot2": {
+        "offset": 7996416,
+        "size": 641024,
+        "address": 9695232,
+        "flags": 3,
+        "digest": "7029f3e03d1fce9263c871743f03811d063c871dbcc3569eab0e0020ef81d238",
+        "parameter": "49141e7e27dd69df6acd9f4d4203014c",
+        "stored_sha256": "e478af006db17fde1b2c33e282c4643b8c46e443a5d0cd17caf6bf5f11411aca"
+      },
+      "postboot3": {
+        "offset": 8637440,
+        "size": 2048,
+        "address": 10336256,
+        "flags": 3,
+        "digest": "dbab365d87330cb360d064caccd04cb5090ae9f7c996596f24f67783e458694c",
+        "parameter": "ec123c9ac64c1fef3264d4165531bab1",
+        "stored_sha256": "c77927f057cc45ac457189f2f8d1080f4641c159e3ce4a19e6ab5ae75890060c"
+      },
+      "postboot4": {
+        "offset": 8639488,
+        "size": 358400,
+        "address": 10338304,
+        "flags": 3,
+        "digest": "857684ff363dc4a89b337270058b8e37ae023e70a75d0bf800f87393410ff038",
+        "parameter": "24042d7fa1dae041f20a371527262d3b",
+        "stored_sha256": "d74e4b0a437a68af3af814705d69bf6431f0678b6516ed0d54c36d76dc41e688"
+      },
+      "postboot5": {
+        "offset": 8997888,
+        "size": 540672,
+        "address": 10696704,
+        "flags": 3,
+        "digest": "6a21bea1a50e521410f3a1946504d512c9c42d7b2defbc51b36714bdf2c0d99a",
+        "parameter": "542cc1d030e85329e7315781a197bdcf",
+        "stored_sha256": "118f7ff74cf23d6dc5804d5d466c932126097c4127f47dc80646bb031b594355"
+      },
+      "post_spare": {
+        "offset": 9538560,
+        "size": 428032,
+        "address": 11237376,
+        "flags": 2,
+        "digest": "cd41db177c6b9e70835dbb239449c9fafd2c09a52213ce4f66e0ca440af49d56",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "cd41db177c6b9e70835dbb239449c9fafd2c09a52213ce4f66e0ca440af49d56"
+      },
+      "armcode": {
+        "offset": 9966592,
+        "size": 4194304,
+        "address": 11665408,
+        "flags": 3,
+        "digest": "86d23af088dbbef2c725f7671224f2f66005b340066397dd557b9bcdf3590e28",
+        "parameter": "255131ebd30a0ef0a2e0d5c9d42ae19e",
+        "stored_sha256": "a1d44784972bde9b536b1af3e10bdf9784bdc2e91a207d51640e752ca0413209"
+      },
+      "eep_ow_a": {
+        "offset": 14160896,
+        "size": 8192,
+        "address": 15859712,
+        "flags": 3,
+        "digest": "305452606efc8b3231eefeb14fd78e0d0381f0414d68f69a09dc8ead73fb8d64",
+        "parameter": "7d4020af2bbbbb34a4c331d88354a382",
+        "stored_sha256": "140801ee0aa2b6dfaefb097962047d599aa9f088a8048a22d68c320b206ded7e"
+      },
+      "eep_ow_b": {
+        "offset": 14169088,
+        "size": 8192,
+        "address": 15990784,
+        "flags": 3,
+        "digest": "305452606efc8b3231eefeb14fd78e0d0381f0414d68f69a09dc8ead73fb8d64",
+        "parameter": "436eb62153db93e355746d7bcd3dd26b",
+        "stored_sha256": "f4ae87a563a06cb7d799e3923c240c5f9713fbccc33685cb60749c2a74b58f99"
+      },
+      "eep_adj": {
+        "offset": 14177280,
+        "size": 12288,
+        "address": 16121856,
+        "flags": 3,
+        "digest": "aae4e376608dd9cdc6cdee5b1435a6437c2b9cc928212eb8a37e17b599c590ad",
+        "parameter": "f76ae5d8e435362bcdc3e437f99562d9",
+        "stored_sha256": "253c398bfe3dfea3e40c29c502d4f1e57bc5184ed0365b8b6b29f8d29ddd3dca"
+      },
+      "eep_fix": {
+        "offset": 14189568,
+        "size": 20480,
+        "address": 16134144,
+        "flags": 3,
+        "digest": "50b4efa0e96bbe00cba45d965b58c3128db0dda4edcee247967b6647e7046d96",
+        "parameter": "5691e0e40c66af66d1ff451f33d47553",
+        "stored_sha256": "6c71af154367eb2a2cbbaeb2f5ab548fa93721f96a7ebe01888f3247b038d9f1"
+      },
+      "history": {
+        "offset": 14210048,
+        "size": 131072,
+        "address": 16252928,
+        "flags": 2,
+        "digest": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471"
+      },
+      "opedata": {
+        "offset": 14341120,
+        "size": 163840,
+        "address": 16384000,
+        "flags": 3,
+        "digest": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "parameter": "cb48cefc7cfff2a35477c641d9016e48",
+        "stored_sha256": "21727d7e46946d286a97827ac4dc68836b286eb998feed47f57314641b12a25f"
+      },
+      "osdover": {
+        "offset": 14504960,
+        "size": 5505024,
+        "address": 16646144,
+        "flags": 3,
+        "digest": "b510db72c9c0b1b78342b28666133ee63e03868de6150ff27f3910b616eed3fe",
+        "parameter": "3eb9ff43a1dfbe909cec71cc9ebf4b64",
+        "stored_sha256": "e7c73e074819bd2b33963f0f4864856d6e031c7c734f1db5a050eaa165f98202"
+      },
+      "osddata": {
+        "offset": 20009984,
+        "size": 4161536,
+        "address": 22151168,
+        "flags": 3,
+        "digest": "515ba4e92c74b012e292de950542102e0e89b62c7e69d1cf23d70d2afd7e3ec6",
+        "parameter": "c9b71a0cde420ac2e2609fbb74b26f96",
+        "stored_sha256": "fa3dd27569de76651e41af2192d364447d9ff6a1e999b8989270bdbb6d7bf178"
+      },
+      "packfile": {
+        "offset": 24171520,
+        "size": 5767168,
+        "address": 27262976,
+        "flags": 3,
+        "digest": "8038a765d8fb07c4d8fb63023849151147481ab5b2adb0679fa730d89b43d340",
+        "parameter": "9baab5938f19906fb1f57002afc19889",
+        "stored_sha256": "d9ceb5e6d87b91cdd7e1d024a9bd1793ad3f4106762c36e8002fc7e1fdaf2afe"
+      },
+      "ninsho_fc1": {
+        "offset": 29938688,
+        "size": 16384,
+        "address": 34734080,
+        "flags": 2,
+        "digest": "d79e004d30972e265ea35b353385c1a2a93cc670d85dd164f5849129faae639d",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "d79e004d30972e265ea35b353385c1a2a93cc670d85dd164f5849129faae639d"
+      },
+      "ninsho_fc2": {
+        "offset": 29955072,
+        "size": 114688,
+        "address": 34865152,
+        "flags": 2,
+        "digest": "0fb19aef2e26fbb568abce93c300cb41b2754c6e309726c880fd11c2a1f7776d",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "0fb19aef2e26fbb568abce93c300cb41b2754c6e309726c880fd11c2a1f7776d"
+      },
+      "avchd_info": {
+        "offset": 30069760,
+        "size": 16384,
+        "address": 34996224,
+        "flags": 2,
+        "digest": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+      },
+      "eep_net_a": {
+        "offset": 30086144,
+        "size": 16384,
+        "address": 35127296,
+        "flags": 2,
+        "digest": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee"
+      },
+      "eep_net_b": {
+        "offset": 30102528,
+        "size": 16384,
+        "address": 35258368,
+        "flags": 2,
+        "digest": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+        "parameter": "00000000000000000000000000000000",
+        "stored_sha256": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee"
+      }
+    },
+    "revision_field_0x1c": "20012001",
+    "revision_field_copy_0x2bc": "20012001"
+  },
+  "same_name_equal": {
+    "boot": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "program": {
+      "flags": true,
+      "size": true,
+      "digest": false,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "storage": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": true,
+      "stored_sha256": true
+    },
+    "postboot1": {
+      "flags": true,
+      "size": true,
+      "digest": false,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "postboot2": {
+      "flags": true,
+      "size": true,
+      "digest": false,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "postboot3": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "postboot4": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "postboot5": {
+      "flags": true,
+      "size": true,
+      "digest": false,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "post_spare": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": true,
+      "stored_sha256": true
+    },
+    "armcode": {
+      "flags": true,
+      "size": true,
+      "digest": false,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "eep_ow_a": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "eep_ow_b": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "eep_adj": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "eep_fix": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "history": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": true,
+      "stored_sha256": true
+    },
+    "opedata": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "osdover": {
+      "flags": true,
+      "size": true,
+      "digest": false,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "osddata": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "packfile": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": false,
+      "stored_sha256": false
+    },
+    "ninsho_fc1": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": true,
+      "stored_sha256": true
+    },
+    "ninsho_fc2": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": true,
+      "stored_sha256": true
+    },
+    "avchd_info": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": true,
+      "stored_sha256": true
+    },
+    "eep_net_a": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": true,
+      "stored_sha256": true
+    },
+    "eep_net_b": {
+      "flags": true,
+      "size": true,
+      "digest": true,
+      "parameter": true,
+      "stored_sha256": true
+    }
+  },
+  "protected_digest_matches_clear": {
+    "1.1": [],
+    "1.2": []
+  }
+}

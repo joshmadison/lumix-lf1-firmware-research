@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "executed_vendor_exe": false,
+  "files": [
+    {
+      "file": "LF1__V12.bin",
+      "size": 30118912,
+      "sha256": "f0adea71f51a4784d5eb40a75229b37120b1a215ac3273bec1fcb0c8ae9e21ff"
+    },
+    {
+      "file": "LF1__V12.zip",
+      "size": 29433265,
+      "sha256": "e668bb493906f9107378597562fd048ab46dfdf346a1c102170c0479b7321645",
+      "members": [
+        {
+          "name": "LF1__V12.bin",
+          "size": 30118912,
+          "sha256": "f0adea71f51a4784d5eb40a75229b37120b1a215ac3273bec1fcb0c8ae9e21ff"
+        }
+      ]
+    },
+    {
+      "file": "LF1__V12.exe",
+      "size": 29591320,
+      "sha256": "b38a06436cee57f0106b9c8bd27abb270cdf2e7430aec131cbe14a93c6bdc89c",
+      "pe_overlay_offset": 92672,
+      "rar4_magic": true,
+      "archive_members": [
+        "LF1__V12.bin"
+      ],
+      "payload_size": 30118912,
+      "payload_sha256": "f0adea71f51a4784d5eb40a75229b37120b1a215ac3273bec1fcb0c8ae9e21ff",
+      "payload_equals_original": true
+    }
+  ]
+}

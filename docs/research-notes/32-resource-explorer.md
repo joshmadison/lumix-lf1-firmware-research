@@ -18,4 +18,4 @@ Downloaded published TZ6__130_DECRYPTED.bin has SHA-256 a9f2e39b0e41808371c29289
 - osdover: magic 0x12345678 and hierarchical pointer-directory layout reproduced; pixel formats are still unresolved.
 - LF1 osddata/osdover remain protected; matching TZ6 layouts are hypotheses until verified on LF1 plaintext.
 
-Data: [resource_validation_2026-11-30.json](data/resource_validation_2026-11-30.json). See 35 for clear TZ30 PACK/LOAD references. Neither resource extraction nor reference patching establishes deployable LF1 firmware.
+See the [comparative evidence](34-firmware-access-and-comparison.md) for the verified TZ30 LOAD module. Neither resource extraction nor reference patching establishes deployable LF1 firmware.

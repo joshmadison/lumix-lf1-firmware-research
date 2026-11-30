@@ -1,7 +1,6 @@
 # Tools
 
-Read-only analysis utilities and prototypes. **None of these decrypt the LF1, write to a camera, or
-contain keys.** Run Python tools with `python3 -I` (isolated mode). They operate on firmware files
+Read-only analysis utilities and prototypes. The tools have no verified LF1 decoder or camera write function. Tests include published reference-model known-answer vectors. Run Python tools with `python3 -I` (isolated mode). They operate on firmware files
 *you* supply; this repo ships none.
 
 ## Container & resources
@@ -17,6 +16,8 @@ python3 -I tools/pana_resource_explorer.py info     your_firmware.bin
 python3 -I tools/pana_resource_explorer.py osdover  your_decrypted_reference.bin osdover
 ```
 
+The container parser retains the legacy `iv_hex` and `encrypted/ciphertext` output labels for compatibility. They identify a parameter field and a protection heuristic. The LF1 cipher and parameter semantics remain unverified.
+
 ## Disassembly & emulation
 | Tool | What it does |
 | :-- | :-- |
@@ -25,20 +26,20 @@ python3 -I tools/pana_resource_explorer.py osdover  your_decrypted_reference.bin
 
 See [`../env/build_binutils_mn10300.sh`](../env/build_binutils_mn10300.sh) to build an MN10300 `objdump`.
 
-## Crypto analysis (research — no keys, no bypass)
+## Offline crypto and format analysis
 | Tool | What it does |
 | :-- | :-- |
 | `panasonic_aes.py` / `panasonic_aes_native.py` / `.c` | AES-variant implementation + validation against published KATs. |
 | `lf1_decrypt_verify.py` | Harness that verifies a candidate plaintext against a module's stored SHA-256. |
-| `lf1_crypto_probe.py` | Statistical cipher-family probe (excludes ECB / raw PRNG streams). |
-| `lf1_distribution_audit.py` | Audit of module flags / clear-vs-encrypted distribution. |
-| `rombackup_analyze.py` | Analyze a ROM-BACKUP export **with privacy redaction** of serials/MACs/keys. |
+| `lf1_crypto_probe.py` | Candidate and statistical probes with model-specific results. |
+| `lf1_distribution_audit.py` | Audit module flags and compare stored bytes with directory digests. |
+| `rombackup_analyze.py` | Analyze a ROM-BACKUP export **with pattern-based redaction**. Review output before sharing. |
 
 ## Prototypes (decryption-independent)
 | Tool | What it does |
 | :-- | :-- |
-| [`filmsim/`](filmsim/) | Film-simulation **reference engine** (tone curves, 3D LUT, channel mixer, …) + schema validator + example sims. The color-math oracle a future native port must reproduce. |
-| [`fwpatch/`](fwpatch/) | Modular, reversible firmware **patch architecture**. Recomputes content integrity only — **never** signs or re-encrypts. Output is marked `NOT_FLASHABLE` (emulator/analysis only). |
+| [`filmsim/`](filmsim/) | Film-simulation **reference engine** (tone curves, 3D LUT, channel mixer, …) + schema validator + example sims. A host-side reference for evaluating candidate rendering behavior. |
+| [`fwpatch/`](fwpatch/) | Modular, reversible firmware **patch architecture**. Recomputes content integrity only — **never** signs or re-encrypts. The tool prints `NOT_FLASHABLE` for analysis copies. The binary itself carries no such marker. Keep both modified images and reverse manifests private, since either can contain vendor bytes. |
 
 ```bash
 # apply a reversible demo patch to a decrypted reference image you own

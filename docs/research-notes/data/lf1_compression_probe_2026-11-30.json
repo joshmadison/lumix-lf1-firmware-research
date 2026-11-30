@@ -1,0 +1,429 @@
+{
+  "input_sha256": "f0adea71f51a4784d5eb40a75229b37120b1a215ac3273bec1fcb0c8ae9e21ff",
+  "positive_and_trailing_controls_passed": [
+    "raw-deflate",
+    "zlib",
+    "gzip",
+    "bzip2",
+    "xz",
+    "lzma-alone"
+  ],
+  "regions": {
+    "boot": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "program": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "postboot1": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "postboot2": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "postboot3": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "postboot4": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "postboot5": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "armcode": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "eep_ow_a": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "eep_ow_b": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "eep_adj": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "eep_fix": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "opedata": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "osdover": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "osddata": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    },
+    "packfile": {
+      "raw-deflate": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "zlib": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "gzip": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "bzip2": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "xz": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      },
+      "lzma-alone": {
+        "status": "rejected",
+        "full_stream_digest_match": false
+      }
+    }
+  }
+}

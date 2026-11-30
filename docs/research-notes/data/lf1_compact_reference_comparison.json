@@ -1,0 +1,916 @@
+{
+  "SZ9__V13": {
+    "exe_sha256": "3f96b5173f774fca32244085c12fc2c6cea116e04cbea186b2638891ccb6bcaa",
+    "bin_sha256": "02da3cba928eebf9c15728250ee4e5eb86e222e9aeffaae0156ed99bfb786aa5",
+    "bytes": 32617984,
+    "magic": "55504400",
+    "regions": [
+      {
+        "name": "boot",
+        "flag": 3,
+        "bytes": 30720,
+        "declared": "ac26bdcc0382e14a2c67b7ed214289986c6849a375c47a251d953c1cb8802349",
+        "stored": "3466aa404346691f503bdd68ce4ded773809848d65dcb0e2de3cce599ca5ad56",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "program",
+        "flag": 3,
+        "bytes": 6887424,
+        "declared": "8e7c8412739e17cefb026a3dd671e44163eedef9c8bdfcd8f92afa9a6bc6e618",
+        "stored": "373b322eab0abb318ebd3ad86c7a5c3459b9297dac678eef5a4d8aae96a0f6a8",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "storage",
+        "flag": 2,
+        "bytes": 0,
+        "declared": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stored": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot1",
+        "flag": 3,
+        "bytes": 958464,
+        "declared": "b494421b4694e6918e299d5f6170837ed35656516d60ce508381898f3456275b",
+        "stored": "419777ff394a90006547ebda8fb3215af57c5ad3f9fed862dcc5418186e9641f",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot2",
+        "flag": 3,
+        "bytes": 460800,
+        "declared": "70112da1548a345c7ec5552f818635fb06b46022a7f036ad4286cb9146a1e524",
+        "stored": "15cc6afaee2ca53200837b643bd6dc9b819a150ddb33a780f41b71f9185d08db",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot3",
+        "flag": 3,
+        "bytes": 358400,
+        "declared": "571496691d3d6802ec480e3f7956a78b43b74f1ba9b0c038b0f410065501fc85",
+        "stored": "f135dff1aa666618fd16594c0e504f7b50b8898e4769c2b92491090350581b06",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot4",
+        "flag": 3,
+        "bytes": 358400,
+        "declared": "2066019652d5ef52b83fad7dd47f523fd43eadf5e531c7da4c4afdcd0dfc04c2",
+        "stored": "f8ff02bb4a7bb02999c84adf98b9aeb409aff1b7b2bb89b037496220519f2f55",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot5",
+        "flag": 3,
+        "bytes": 804864,
+        "declared": "ec5476ad7990f83c4b55d66ad941e6ed7d774ccccbcf76299c05579d91d9f39b",
+        "stored": "ca87e0167a7f9ab8c37c658a6483390f445e72603259a94660f2aea82262375b",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "post_spare",
+        "flag": 2,
+        "bytes": 204800,
+        "declared": "bde1ad06f099691704c1fee05bc1bda810539d8cb1aefd5ea6fcdf77b4a1be0f",
+        "stored": "bde1ad06f099691704c1fee05bc1bda810539d8cb1aefd5ea6fcdf77b4a1be0f",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_ow_a",
+        "flag": 3,
+        "bytes": 8192,
+        "declared": "0cdba4eb381fbbf4fa7328618f9eafe2cece4fb45558a0d93ba595d5762bb42f",
+        "stored": "5e48b823d5198225f92ce666410b22579b3ae6f2691ab48d9e6aa398353c1f55",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_ow_b",
+        "flag": 3,
+        "bytes": 8192,
+        "declared": "0cdba4eb381fbbf4fa7328618f9eafe2cece4fb45558a0d93ba595d5762bb42f",
+        "stored": "6346af8b488b51f8c8d4bde60702cf9b28c237d7062461721384a3e243d03b49",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_adj",
+        "flag": 3,
+        "bytes": 12288,
+        "declared": "f35a1ed5fc3657642257b23ddacf54b2f6ad87a67d4b38dd057fe6c4cabc30f1",
+        "stored": "64eb7b76aafb854fc39128e6dadaa63b5868d53157d4e2a0a1dc9176bf0feca1",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_fix",
+        "flag": 3,
+        "bytes": 20480,
+        "declared": "c109e741002f18a78bdb73aaeda53208382a1e713240962638ae4924b9bc9b17",
+        "stored": "f67b75db15328244de8fcdb932d9c638b49cb66d8181c6b4394749f26770dd5a",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "history",
+        "flag": 3,
+        "bytes": 131072,
+        "declared": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+        "stored": "09431835eae605319b78e112cdf47723c2c0101707cb6ddd91334309098ff3a5",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "opedata",
+        "flag": 3,
+        "bytes": 131072,
+        "declared": "c0492b0e67ca6111509f17549e92f3ae0d6aeaf592e56e532f9ecff6aa081268",
+        "stored": "dd40fd8ad899c9f9634688541c43fb7520d9f8c0d59d9f9b4c79a12115442070",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "osdover",
+        "flag": 3,
+        "bytes": 4980736,
+        "declared": "530536cbe551ec521ee6cdb937e4354a4908b327f19cdc030cc5f25b3e2f84dc",
+        "stored": "9e0aa2d754c6ddae627247385755107f863f509784aa661f2c5d6e0c7c14ba15",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "osddata",
+        "flag": 3,
+        "bytes": 2883584,
+        "declared": "200e943ae689726074a737c8956f571528ec62d92c462c7433ec85d0c9711c7b",
+        "stored": "ae3ce70ab4e2944096a4e692c5ef013e03ac2481711ec41a684846ef2a92ae0a",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "packfile",
+        "flag": 3,
+        "bytes": 5767168,
+        "declared": "7ac2e48a31d739cb9abc235a805d11eef979e07ea182e248b9557cfd8d52e76a",
+        "stored": "ac4aabd2f28933cd710d5ef38893cda61ed601362debd2888cab623d2e6739a2",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "ninsho_fc1",
+        "flag": 2,
+        "bytes": 16384,
+        "declared": "7fcb58a51728238134799ec52afb262a0d178e95c60c3c5d093efad7f471bd1f",
+        "stored": "7fcb58a51728238134799ec52afb262a0d178e95c60c3c5d093efad7f471bd1f",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "ninsho_fc2",
+        "flag": 2,
+        "bytes": 114688,
+        "declared": "9fa1b6515dd35fef0eefff3c34b1603e6e10b65024285243389c5fbc96983941",
+        "stored": "9fa1b6515dd35fef0eefff3c34b1603e6e10b65024285243389c5fbc96983941",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "frame_pack",
+        "flag": 3,
+        "bytes": 3670016,
+        "declared": "3201cb89a1096c5e2855c9bf61b12ef63aaf934a443dec51282fbbd7df402265",
+        "stored": "54fc0c922c2e4fd97e87d338b21aa725f6e0ee8b7296552116ae342a60ef8088",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "avchd_info",
+        "flag": 2,
+        "bytes": 16384,
+        "declared": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "stored": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "wifi_prog",
+        "flag": 3,
+        "bytes": 1611776,
+        "declared": "186d5302f221c90fa5eaac36c4c3a7bab3bdcea2b523085b861484bd3e400bc9",
+        "stored": "14c4762cd820dce951c67b680b0c84b1de33ab95d83e8fc4c6da6c29a95d0e1d",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_net_a",
+        "flag": 3,
+        "bytes": 16384,
+        "declared": "7fca6b5b24bf80b2c3817f8f3fdb24d56927cc293f0e6ed7da7d1dada4272980",
+        "stored": "fb716971211ee26c1c911c83d0e2ad8c5c20c5285f917326fdfd4f26c9150103",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_net_b",
+        "flag": 3,
+        "bytes": 16384,
+        "declared": "7fca6b5b24bf80b2c3817f8f3fdb24d56927cc293f0e6ed7da7d1dada4272980",
+        "stored": "8e384b6e376c80168da017a4d1b04290e16d4fac2c2226b10e81d00e755aa557",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "beauty_prog",
+        "flag": 3,
+        "bytes": 3145728,
+        "declared": "42942676ed22bcd9f8bde83f454a7b855f84fc22db2264d0a216bd080a977799",
+        "stored": "de423ec9ac8fc1d103e71433dc473de7d2aefb2fad5a2ddaa05649875c980d66",
+        "declared_lf1": null,
+        "stored_lf1": null
+      }
+    ]
+  },
+  "SZ5__V12": {
+    "exe_sha256": "247c00b2696e947043a2960a5392bb5442420d5f9955f53e4e2f01e438e77644",
+    "bin_sha256": "c96dc4a5e8cfe49442b4f56b0fa5485e28d7bbe931a33241a24ec576c59011c9",
+    "bytes": 46531584,
+    "magic": "55504400",
+    "regions": [
+      {
+        "name": "boot",
+        "flag": 3,
+        "bytes": 30720,
+        "declared": "f2656e3b246d0c24a8589418f8e6d63cc5ad630b62a0fe879632509d9744a398",
+        "stored": "ba2383d5836e1f50b3064de3a3cd6786907a420dace046dd53160ddda304da56",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "program",
+        "flag": 3,
+        "bytes": 8257536,
+        "declared": "1ad5a8a1ff5cfdbd939484022901d51807061358b2a19d06093452fbeaa5ac18",
+        "stored": "1ec42d7b897d157ed59bc3788cf5774538e221bb06fefe7665c47f5123f33b8b",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "storage",
+        "flag": 2,
+        "bytes": 0,
+        "declared": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stored": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_ow_a",
+        "flag": 3,
+        "bytes": 8192,
+        "declared": "0ec03f597de0da0084457da2722b8fd6567cb5fc33bcfe9dc7a63f968f87e6d9",
+        "stored": "3b7f814bfd42ff0732dbf42bece6979d4602ed0ed6176338a5d220871a6085a1",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_ow_b",
+        "flag": 3,
+        "bytes": 8192,
+        "declared": "0ec03f597de0da0084457da2722b8fd6567cb5fc33bcfe9dc7a63f968f87e6d9",
+        "stored": "9327d2493109ba17a81e1a3f7440ed8cca7e43b32748059b703abe71273798c8",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_adj",
+        "flag": 3,
+        "bytes": 12288,
+        "declared": "43e7d0b42c5f3e9eb18a1c1eebdb7b8d7079722effdd2394ffb0003ae38308e5",
+        "stored": "6cc94a889649ae811fe6bd6042e42ccc99d4bbca8bf6185af06e98b61db20c75",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_fix",
+        "flag": 3,
+        "bytes": 20480,
+        "declared": "aa5cdfd8a20669bfd7b18ea384eac69507cbb7914623c4243c35be5319db520d",
+        "stored": "b0f35c5a0e5775e6ee8c7f533007fdb551d2e7f2074085f5755edb804c02e94d",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "history",
+        "flag": 2,
+        "bytes": 131072,
+        "declared": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+        "stored": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "opedata",
+        "flag": 3,
+        "bytes": 163840,
+        "declared": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored": "3e3cbd961f2a5af18f328dec0bf04376280d5c92e412df7d41b3b28377a90b36",
+        "declared_lf1": "opedata",
+        "stored_lf1": null
+      },
+      {
+        "name": "osdover",
+        "flag": 3,
+        "bytes": 4718592,
+        "declared": "b87d04f0bb8d107d76dba1d7c145880b579cb38f7a2a1c075ed065437345f1bc",
+        "stored": "ac8695be9c067eea60d5694770449f3d976fd9cdd6065d5147ce0328afd5ce53",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "osddata",
+        "flag": 3,
+        "bytes": 2097152,
+        "declared": "0645bdf3c9519d11c66fdf6db2ab57f138ee633272bbc815ee397fbd87e9221a",
+        "stored": "80abc4ff96b1c70c23ad37fb5d7bafd90ccdec15516eb3081f08f691e645d083",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "packfile",
+        "flag": 3,
+        "bytes": 5767168,
+        "declared": "a908e485f6bb729c81992168ae1f89af0bae8dc2af3d7e729f27b9598752ce4a",
+        "stored": "bae79912b3c3ea04a3622376ae4e1b248b391b211762d895781c403803b8836a",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "ninsho_fc1",
+        "flag": 3,
+        "bytes": 16384,
+        "declared": "7fcb58a51728238134799ec52afb262a0d178e95c60c3c5d093efad7f471bd1f",
+        "stored": "1afcde36e6777279d18a681269cf58cf592bcedf0bade9a458c2b619711fc636",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "ninsho_fc2",
+        "flag": 3,
+        "bytes": 114688,
+        "declared": "9fa1b6515dd35fef0eefff3c34b1603e6e10b65024285243389c5fbc96983941",
+        "stored": "4aa891da04f137e5c16a23d42e48e6a37ce1d021c030f3f6893912d66d30b088",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "web_uploade",
+        "flag": 2,
+        "bytes": 8388608,
+        "declared": "a6832dfe1031d75d016a644c14b1da0b1beb413d89ed786966d5c9d851806e84",
+        "stored": "a6832dfe1031d75d016a644c14b1da0b1beb413d89ed786966d5c9d851806e84",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "frame_pack",
+        "flag": 3,
+        "bytes": 3670016,
+        "declared": "3201cb89a1096c5e2855c9bf61b12ef63aaf934a443dec51282fbbd7df402265",
+        "stored": "70873bdbd9fea7c28806592fd91fdba10fb5d5344c6961d97a2959b888e514fe",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "wifi_prog",
+        "flag": 3,
+        "bytes": 2605056,
+        "declared": "9316997d79015238117f152af2e0bbdb194cf9a6beb2c93284ddb32f7890ddbf",
+        "stored": "f194387ac0659eeba682a6f7eb889474fb07ca9abd62e7c83283fce60502a5b5",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_net_a",
+        "flag": 3,
+        "bytes": 16384,
+        "declared": "7fca6b5b24bf80b2c3817f8f3fdb24d56927cc293f0e6ed7da7d1dada4272980",
+        "stored": "278ff04efca39015c54f4a3a5998d630fa0f121c3c8da481683d826f9367ea80",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_net_b",
+        "flag": 3,
+        "bytes": 16384,
+        "declared": "7fca6b5b24bf80b2c3817f8f3fdb24d56927cc293f0e6ed7da7d1dada4272980",
+        "stored": "4fe4fd4732da2ac19d70478946616ac19213c0dab14eaa25c1455bab07b81c27",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "wifi_data",
+        "flag": 2,
+        "bytes": 10485760,
+        "declared": "e5b844cc57f57094ea4585e235f36c78c1cd222262bb89d53c94dcb4d6b3e55d",
+        "stored": "e5b844cc57f57094ea4585e235f36c78c1cd222262bb89d53c94dcb4d6b3e55d",
+        "declared_lf1": null,
+        "stored_lf1": null
+      }
+    ]
+  },
+  "FT5__V14": {
+    "exe_sha256": "a8c4845d53d1b94caffd5176de46fda24b830a5cee2ab27dcb5586890dbc641a",
+    "bin_sha256": "e25be15bda93e92c9fde01860106ce78d31cc8fd04db7707a92056c5a1e771ad",
+    "bytes": 104306176,
+    "magic": "55504400",
+    "regions": [
+      {
+        "name": "boot",
+        "flag": 3,
+        "bytes": 32768,
+        "declared": "1ed5f4ec29e0fc15eed45d8ad959c3341e5807e23a8d7d94bee733ae6b0c8d6b",
+        "stored": "b5b4764bd00e857e73b06680ecd2339436a9d8721b6d8adfef3bdf18440781bc",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "program",
+        "flag": 3,
+        "bytes": 7178240,
+        "declared": "711b4331148ae0e41462c1e10738ea80179bc6310a15539b1db347b34973a4a7",
+        "stored": "c881ab4c8d9ea38eac00294f4114a6fb492bb1925e8e0ade30ac74653eebe802",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "storage",
+        "flag": 2,
+        "bytes": 0,
+        "declared": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stored": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot1",
+        "flag": 3,
+        "bytes": 1175552,
+        "declared": "7e958261d611b5fdb964feb965ce561d10cbcc35c1f3722a722c85e59821e9c5",
+        "stored": "3e51af48c656be13545ddf2206c50e1895e3bd30786e8f8fd28ab301117ee1be",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot2",
+        "flag": 3,
+        "bytes": 641024,
+        "declared": "e28ed7e0e0bdbf154f6ec6aa8a7efbe3f5d835f116e11e127e0b40abe7f8df00",
+        "stored": "dccb6ad3eab955b254cf9b988e17a98f69f1e297f9feceac742cba8a18744d48",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot3",
+        "flag": 3,
+        "bytes": 2048,
+        "declared": "711ce2937887654bc1b313554b664ee17b2e441b460c49353c612eaae64ac394",
+        "stored": "8896229e19f342aff503a5637e263e6f87855421cdcd12e498d0fd7ba9e0956c",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot4",
+        "flag": 3,
+        "bytes": 358400,
+        "declared": "a234fdbe4b69c8ba587256b4be2f581334ef99c03df56e52ee606fd8e7460633",
+        "stored": "a35d4eae3da55121ffd2a318c4085cc7ca6d8887150f34739bf0e0e51bba51a5",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot5",
+        "flag": 3,
+        "bytes": 802816,
+        "declared": "d257f5a1b5a42aa09481b203b2f5e2f8029914f1b70cc562dbab5454c7b2c540",
+        "stored": "621a681a888047d95cdc942efea0bba7dbe40e06cad62bd11bc02e3fe081e9ab",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "post_spare",
+        "flag": 2,
+        "bytes": 165888,
+        "declared": "53457e1dd28ed2ced6dafc2c4f0620ef7ba7ca144157585e050d176a1948ee39",
+        "stored": "53457e1dd28ed2ced6dafc2c4f0620ef7ba7ca144157585e050d176a1948ee39",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "armcode",
+        "flag": 3,
+        "bytes": 4194304,
+        "declared": "452e6809c478aaf06edda2105d61294d99ebbf6eec77323980eadd76641b3df8",
+        "stored": "ae19f1d54f434d19094a0d66fe5edf2328b16cd52f0776bb77550357955ae6d9",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_ow_a",
+        "flag": 3,
+        "bytes": 8192,
+        "declared": "84d047d8576d08e9d3992af006324022f21e1a1ac41c2b148edac930b6d6db39",
+        "stored": "e503b2ed07c2ed4ea5cda523a5142a38fdd0ce9cb3055da6d40468b03e91fc9b",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_ow_b",
+        "flag": 3,
+        "bytes": 8192,
+        "declared": "84d047d8576d08e9d3992af006324022f21e1a1ac41c2b148edac930b6d6db39",
+        "stored": "adee79c37e7a0c4a3e9351b7d9eeb6e34f05f705fb08c0e52fb6fc460501bd5a",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_adj",
+        "flag": 3,
+        "bytes": 12288,
+        "declared": "2facafab1aaecd9ec7537af14972b837fdcbffe1c6556e5c1f444acd9ef4ffd9",
+        "stored": "d634ad3786bfc49a25cf8658f2ef7d7b83ad5234e3cd0fcb4c74acfe6c70b064",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_fix",
+        "flag": 3,
+        "bytes": 20480,
+        "declared": "9f286a8c41f8b6477325e174cad0f38bc2fef8d298348b99b73aa2c9650b35c6",
+        "stored": "3f51f701f4a23529b5d7e26d66449f905f3775f7b2939e09d2bd611147b47a9d",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "history",
+        "flag": 2,
+        "bytes": 131072,
+        "declared": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+        "stored": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "opedata",
+        "flag": 3,
+        "bytes": 163840,
+        "declared": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored": "f46cb4ef0d1c413efa4c5ad2019dceecb7b06dd053c1292af458ef48d6a3c16a",
+        "declared_lf1": "opedata",
+        "stored_lf1": null
+      },
+      {
+        "name": "osdover",
+        "flag": 3,
+        "bytes": 5505024,
+        "declared": "8fc37c38cc405135d34ecb8f5e3a26af9ea2a32f72561f42f10b7cc7e81ea713",
+        "stored": "3d6426d4235a9386b6ca02b8c89e18c7d2587503bef7860d9147c8c1674198ba",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "osddata",
+        "flag": 3,
+        "bytes": 3506176,
+        "declared": "1f830c7066728e3b4a9d74b9b3708ab96d177bbc2861526bc3d5bae2ed24e987",
+        "stored": "c817dc2a4ab27ec733822317ae64f1c0d78f098ec25a3bab727e80e1ba2a6217",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "packfile",
+        "flag": 3,
+        "bytes": 5767168,
+        "declared": "f51495202165db496c79383aeb3a637609aaf7d7fcc58c8a4e77d33049e25eab",
+        "stored": "fc34249f8fb00c4692b37dd16d32fff5d984971c4d67b9de6e688d198c6b0436",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "ninsho_fc1",
+        "flag": 2,
+        "bytes": 16384,
+        "declared": "5b859e4cd245924592c6a7a5dec7c62960576209e85d554440587305854169da",
+        "stored": "5b859e4cd245924592c6a7a5dec7c62960576209e85d554440587305854169da",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "ninsho_fc2",
+        "flag": 2,
+        "bytes": 114688,
+        "declared": "db41dedd2076bee38790cd179f66ed4fdc2cdf5bd3650fa3a53b2e330171feea",
+        "stored": "db41dedd2076bee38790cd179f66ed4fdc2cdf5bd3650fa3a53b2e330171feea",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "avchd_info",
+        "flag": 2,
+        "bytes": 16384,
+        "declared": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "stored": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_net_a",
+        "flag": 3,
+        "bytes": 16384,
+        "declared": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+        "stored": "ab5b03c8ae841df8f4adc67b4336dffd792316c9afb882b4470be26d1f95f663",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_net_b",
+        "flag": 3,
+        "bytes": 16384,
+        "declared": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+        "stored": "ced60bd072ff12b4a5e0644b14726e16b312c90a2b98225f52b3d41658b385ed",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "map",
+        "flag": 3,
+        "bytes": 71827456,
+        "declared": "5e93c706ec8b62d15965bc189ea4529d487555be14cdc38cb11f36c8e32b4a36",
+        "stored": "3a2370b0a9e53ed8314c4ead1e4182196f88c599cdcfd1db67538db5fd833aa0",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "gps_assist",
+        "flag": 2,
+        "bytes": 2621440,
+        "declared": "4930a822acf8c0f06eb5e6924cd7948af05e31e4d842372281baa0bf4926b138",
+        "stored": "4930a822acf8c0f06eb5e6924cd7948af05e31e4d842372281baa0bf4926b138",
+        "declared_lf1": null,
+        "stored_lf1": null
+      }
+    ]
+  },
+  "TS5__V14": {
+    "exe_sha256": "ac55ce295122fbd386a7a24319caef1e589f9a04c989c5c0f1408e5d2d98b3af",
+    "bin_sha256": "e25be15bda93e92c9fde01860106ce78d31cc8fd04db7707a92056c5a1e771ad",
+    "bytes": 104306176,
+    "magic": "55504400",
+    "regions": [
+      {
+        "name": "boot",
+        "flag": 3,
+        "bytes": 32768,
+        "declared": "1ed5f4ec29e0fc15eed45d8ad959c3341e5807e23a8d7d94bee733ae6b0c8d6b",
+        "stored": "b5b4764bd00e857e73b06680ecd2339436a9d8721b6d8adfef3bdf18440781bc",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "program",
+        "flag": 3,
+        "bytes": 7178240,
+        "declared": "711b4331148ae0e41462c1e10738ea80179bc6310a15539b1db347b34973a4a7",
+        "stored": "c881ab4c8d9ea38eac00294f4114a6fb492bb1925e8e0ade30ac74653eebe802",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "storage",
+        "flag": 2,
+        "bytes": 0,
+        "declared": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stored": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot1",
+        "flag": 3,
+        "bytes": 1175552,
+        "declared": "7e958261d611b5fdb964feb965ce561d10cbcc35c1f3722a722c85e59821e9c5",
+        "stored": "3e51af48c656be13545ddf2206c50e1895e3bd30786e8f8fd28ab301117ee1be",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot2",
+        "flag": 3,
+        "bytes": 641024,
+        "declared": "e28ed7e0e0bdbf154f6ec6aa8a7efbe3f5d835f116e11e127e0b40abe7f8df00",
+        "stored": "dccb6ad3eab955b254cf9b988e17a98f69f1e297f9feceac742cba8a18744d48",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot3",
+        "flag": 3,
+        "bytes": 2048,
+        "declared": "711ce2937887654bc1b313554b664ee17b2e441b460c49353c612eaae64ac394",
+        "stored": "8896229e19f342aff503a5637e263e6f87855421cdcd12e498d0fd7ba9e0956c",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot4",
+        "flag": 3,
+        "bytes": 358400,
+        "declared": "a234fdbe4b69c8ba587256b4be2f581334ef99c03df56e52ee606fd8e7460633",
+        "stored": "a35d4eae3da55121ffd2a318c4085cc7ca6d8887150f34739bf0e0e51bba51a5",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "postboot5",
+        "flag": 3,
+        "bytes": 802816,
+        "declared": "d257f5a1b5a42aa09481b203b2f5e2f8029914f1b70cc562dbab5454c7b2c540",
+        "stored": "621a681a888047d95cdc942efea0bba7dbe40e06cad62bd11bc02e3fe081e9ab",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "post_spare",
+        "flag": 2,
+        "bytes": 165888,
+        "declared": "53457e1dd28ed2ced6dafc2c4f0620ef7ba7ca144157585e050d176a1948ee39",
+        "stored": "53457e1dd28ed2ced6dafc2c4f0620ef7ba7ca144157585e050d176a1948ee39",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "armcode",
+        "flag": 3,
+        "bytes": 4194304,
+        "declared": "452e6809c478aaf06edda2105d61294d99ebbf6eec77323980eadd76641b3df8",
+        "stored": "ae19f1d54f434d19094a0d66fe5edf2328b16cd52f0776bb77550357955ae6d9",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_ow_a",
+        "flag": 3,
+        "bytes": 8192,
+        "declared": "84d047d8576d08e9d3992af006324022f21e1a1ac41c2b148edac930b6d6db39",
+        "stored": "e503b2ed07c2ed4ea5cda523a5142a38fdd0ce9cb3055da6d40468b03e91fc9b",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_ow_b",
+        "flag": 3,
+        "bytes": 8192,
+        "declared": "84d047d8576d08e9d3992af006324022f21e1a1ac41c2b148edac930b6d6db39",
+        "stored": "adee79c37e7a0c4a3e9351b7d9eeb6e34f05f705fb08c0e52fb6fc460501bd5a",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_adj",
+        "flag": 3,
+        "bytes": 12288,
+        "declared": "2facafab1aaecd9ec7537af14972b837fdcbffe1c6556e5c1f444acd9ef4ffd9",
+        "stored": "d634ad3786bfc49a25cf8658f2ef7d7b83ad5234e3cd0fcb4c74acfe6c70b064",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_fix",
+        "flag": 3,
+        "bytes": 20480,
+        "declared": "9f286a8c41f8b6477325e174cad0f38bc2fef8d298348b99b73aa2c9650b35c6",
+        "stored": "3f51f701f4a23529b5d7e26d66449f905f3775f7b2939e09d2bd611147b47a9d",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "history",
+        "flag": 2,
+        "bytes": 131072,
+        "declared": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+        "stored": "fa43239bcee7b97ca62f007cc68487560a39e19f74f3dde7486db3f98df8e471",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "opedata",
+        "flag": 3,
+        "bytes": 163840,
+        "declared": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+        "stored": "f46cb4ef0d1c413efa4c5ad2019dceecb7b06dd053c1292af458ef48d6a3c16a",
+        "declared_lf1": "opedata",
+        "stored_lf1": null
+      },
+      {
+        "name": "osdover",
+        "flag": 3,
+        "bytes": 5505024,
+        "declared": "8fc37c38cc405135d34ecb8f5e3a26af9ea2a32f72561f42f10b7cc7e81ea713",
+        "stored": "3d6426d4235a9386b6ca02b8c89e18c7d2587503bef7860d9147c8c1674198ba",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "osddata",
+        "flag": 3,
+        "bytes": 3506176,
+        "declared": "1f830c7066728e3b4a9d74b9b3708ab96d177bbc2861526bc3d5bae2ed24e987",
+        "stored": "c817dc2a4ab27ec733822317ae64f1c0d78f098ec25a3bab727e80e1ba2a6217",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "packfile",
+        "flag": 3,
+        "bytes": 5767168,
+        "declared": "f51495202165db496c79383aeb3a637609aaf7d7fcc58c8a4e77d33049e25eab",
+        "stored": "fc34249f8fb00c4692b37dd16d32fff5d984971c4d67b9de6e688d198c6b0436",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "ninsho_fc1",
+        "flag": 2,
+        "bytes": 16384,
+        "declared": "5b859e4cd245924592c6a7a5dec7c62960576209e85d554440587305854169da",
+        "stored": "5b859e4cd245924592c6a7a5dec7c62960576209e85d554440587305854169da",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "ninsho_fc2",
+        "flag": 2,
+        "bytes": 114688,
+        "declared": "db41dedd2076bee38790cd179f66ed4fdc2cdf5bd3650fa3a53b2e330171feea",
+        "stored": "db41dedd2076bee38790cd179f66ed4fdc2cdf5bd3650fa3a53b2e330171feea",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "avchd_info",
+        "flag": 2,
+        "bytes": 16384,
+        "declared": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "stored": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_net_a",
+        "flag": 3,
+        "bytes": 16384,
+        "declared": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+        "stored": "ab5b03c8ae841df8f4adc67b4336dffd792316c9afb882b4470be26d1f95f663",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "eep_net_b",
+        "flag": 3,
+        "bytes": 16384,
+        "declared": "0fbba07a833d4dcfc7024eaf313661a0ba8f80a05c6d29b8801c612e10e60dee",
+        "stored": "ced60bd072ff12b4a5e0644b14726e16b312c90a2b98225f52b3d41658b385ed",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "map",
+        "flag": 3,
+        "bytes": 71827456,
+        "declared": "5e93c706ec8b62d15965bc189ea4529d487555be14cdc38cb11f36c8e32b4a36",
+        "stored": "3a2370b0a9e53ed8314c4ead1e4182196f88c599cdcfd1db67538db5fd833aa0",
+        "declared_lf1": null,
+        "stored_lf1": null
+      },
+      {
+        "name": "gps_assist",
+        "flag": 2,
+        "bytes": 2621440,
+        "declared": "4930a822acf8c0f06eb5e6924cd7948af05e31e4d842372281baa0bf4926b138",
+        "stored": "4930a822acf8c0f06eb5e6924cd7948af05e31e4d842372281baa0bf4926b138",
+        "declared_lf1": null,
+        "stored_lf1": null
+      }
+    ]
+  }
+}

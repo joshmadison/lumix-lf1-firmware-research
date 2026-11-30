@@ -1,8 +1,8 @@
 # 02 — UPD Container Structure
 
-**Reviewed: 2026-11-30 (Phase 6A, increment 3).** Current project state: LF1 decryption is unresolved (FC-5.2 unmet). Cipher, key location, `param` semantics, LF1 ISA and signature enforcement remain unconfirmed. Failed candidates exclude only tested combinations; TZ40 cipher probes do not prove the LF1 cipher. TZ6 formats and patch demonstrations are reference results, not LF1-native capabilities. See [current baseline](00-CONSOLIDATED-BASELINE.md) and [index](../README.md). Historical proposals below are superseded wherever they conflict with that baseline; no camera action is authorized by this document.
+Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
-> **Phase-5E correction (see `findings/27`):** `word8`/`0x20`=4 is a **generation-wide constant** (FT5/TS5/TZ40), not an LF1 selector; `0x024` is a **BCD build stamp** (LF1 V1.2 = 03-28 14:19); the 64-byte block @0x220 is a **random-per-build 'maybe-signature', not a confirmed ECDSA signature**. Validated vs public TZ40_V13.bin.
+> **Phase-5E correction (see `findings/27`):** `word8`/`0x20`=4 is a **generation-wide constant** (FT5/TS5/TZ40), not an LF1 selector; `0x024` is a **BCD build stamp** (LF1 V1.2 = 03-28 14:19); the 64-byte block @0x220 is a **build-varying field of unknown function**. Validated vs public TZ40_V13.bin.
 
 
 **Confidence: CONFIRMED** (direct parse of the LF1 image, this study)
@@ -12,9 +12,9 @@
 ```mermaid
 flowchart TB
     H0["0x000 - Header (0x200 bytes)<br/>magic 'UPD' - model 'LF1' - version - date - payload size"]
-    P["0x200 - 'panasonic' block (160 bytes)<br/>+ 64-byte auth field (maybe-signature)"]
+    P["0x200 - 'panasonic' block (160 bytes)<br/>Includes 64-byte candidate field at 0x220"]
     H1["0x2A0 - Header copy + region table<br/>92-byte entries, ends at 0xB8C"]
-    R["0x200+ - 24 region payloads<br/>type 3 = encrypted - type 2 = plaintext"]
+    R["0x200+ - 24 region payloads<br/>flag 3 = protected; flag 2 = stored-byte digest verified"]
     H0 --> P --> H1 --> R
     R --> MAP["Load-address memory map<br/>boot 0x0 - program 0x80000 - armcode 0xB20000<br/>GUI osdover/osddata/packfile at 0xFE0000+<br/>auth + Wi-Fi EEPROM at 0x2120000+"]
 ```
@@ -22,11 +22,11 @@ flowchart TB
 ## Container
 - Magic `UPD\0` (`0x55 0x50 0x44 0x00`) at offset `0x000`; model tag `LF1\0`.
 - The 0x200-byte header carries a version field, a date field (decodes to the 2014 release window), and a total-payload-size field = `0x1CB9200` (= file size − `0x200`).
-- At `0x200`: a 160-byte block beginning with ASCII **`panasonic`**, followed by 64 non-zero bytes (see `04-authentication-fields.md`).
+- At `0x200`: a 160-byte block beginning with ASCII **`panasonic`** and containing the 64-byte field at `0x220` (see `04-authentication-fields.md`).
 - At `0x2A0`: a second copy of the header, immediately followed by the **region table**.
 
 ## Region table entry layout (92 bytes each)
-`name[12]` · `file_offset` u32 · `size` u32 · `load_address` u32 · `type` u32 · `auth_field[48]`
+`name[12]` · `file_offset` u32 · `size` u32 · `load_address` u32 · `type` u32 · `digest[32]` · `param[16]` · `reserved[16]`
 All integers little-endian. `file_offset` is relative to `0x200`. Table ends at `0xB8C`.
 
 ## The 24 regions (CONFIRMED values)
@@ -58,10 +58,10 @@ All integers little-endian. `file_offset` is relative to `0x200`. Table ends at 
 | 24 | eep_net_b | 16,384 | 0x021A0000 | 2 |
 
 ## Interpretation
-- **`type` field meaning (STRONGLY SUPPORTED):** type 3 = encrypted payload (see `03`); type 2 = plaintext/trivial (verified plaintext for `ninsho_*`; zero/0xFF-filled for the rest). This correlation is exact across all 24 populated regions.
+- **`type` field meaning (STRONGLY SUPPORTED):** flag 3 denotes protected payloads with evidence consistent with encryption (see `03`). Flag 2 denotes spans verified as stored (verified plaintext for `ninsho_*`; zero/0xFF-filled for the rest). This correlation is exact across all 24 directory entries.
 - **Load addresses describe the device memory map (CONFIRMED values; INFERRED meaning):** `boot`→0x0, main `program`→0x80000, a separate 4 MB `armcode`→0xB20000, GUI resources (`osdover`,`osddata`,`packfile`) in a ~15 MB block at 0xFE0000–0x1F80000, and auth/cert + Wi-Fi EEPROM regions at the top (0x2120000+).
 - **`ninsho` = 認証 (certification/authentication)** — `ninsho_fc2` begins with ASCII `DYC0` and is plaintext (see `03`/`04`).
-- **Relevance to goals:** GUI and color/rendering resources are *separate data regions at known addresses*, not inlined in code. This is the natural target for film-sim / JPEG-color / GUI work **if** the payloads can be decrypted and their internal formats understood.
+- **Relevance to goals:** Module names suggest candidate UI resources. Their internal layouts and links to the rendering pipeline remain unverified.
 
 ## Reproduction
-Scripts used (read-only): `parse.py` (table), `characterize.py` (stats), `authcheck.py`, `iv.py`. Run against a copy of `LF1__V12.bin`; the original is never written.
+Use the current [container parser](../../tools/lf1_container.py) and [distribution audit](../../tools/lf1_distribution_audit.py). The original experiments used separate table, statistics, digest and parameter scripts. Run against a copy of `LF1__V12.bin`; the original is never written.

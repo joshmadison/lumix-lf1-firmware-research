@@ -1,0 +1,52 @@
+{
+  "input_sha256": {
+    "LF1": "f0adea71f51a4784d5eb40a75229b37120b1a215ac3273bec1fcb0c8ae9e21ff",
+    "TZ30": "fbc51b27e38008b9aef0146b55d1683035c86c076d1890ed44af232c70309cb2"
+  },
+  "pairs": {
+    "LF1 eep_ow_a / eep_ow_b": {
+      "bytes": 8192,
+      "digest": "305452606efc8b3231eefeb14fd78e0d0381f0414d68f69a09dc8ead73fb8d64",
+      "equal_aligned_blocks": 0,
+      "shared_distinct_blocks": 0,
+      "unique_blocks": [
+        512,
+        512
+      ],
+      "periods_matching_entire_xor": []
+    },
+    "TZ30 eep_ow_a / eep_ow_b": {
+      "bytes": 8192,
+      "digest": "a11dd900c0357ce274bea25e2093a29c5df0227bc9a0104fda6c93f5fcb7839c",
+      "equal_aligned_blocks": 0,
+      "shared_distinct_blocks": 0,
+      "unique_blocks": [
+        512,
+        512
+      ],
+      "periods_matching_entire_xor": []
+    },
+    "TZ30 eep3_ow_a / eep3_ow_b": {
+      "bytes": 10240,
+      "digest": "e119614991497086db6e25024da0fef7de888a883f2adb3b95c2bb9ee3a4f85e",
+      "equal_aligned_blocks": 0,
+      "shared_distinct_blocks": 0,
+      "unique_blocks": [
+        640,
+        640
+      ],
+      "periods_matching_entire_xor": []
+    },
+    "LF1 / TZ30 opedata": {
+      "bytes": 163840,
+      "digest": "92de42832f37b97eb8c7a2a3b59b7ca4e1f24cdd74d77d8a8319a6828c603559",
+      "equal_aligned_blocks": 0,
+      "shared_distinct_blocks": 0,
+      "unique_blocks": [
+        10240,
+        10240
+      ],
+      "periods_matching_entire_xor": []
+    }
+  }
+}
