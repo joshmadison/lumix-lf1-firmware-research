@@ -1,0 +1,10 @@
+# SYNTHETIC TEST FIXTURE - NOT REAL LF1 DATA
+# fabricated to test rombackup_analyze.py (shape only; values invented)
+MODEL=DMC-XXX
+SERIAL=12345678
+WIFI_SSID=FAKE-CAM-NET
+WIFI_KEY=notarealpassword
+MAC=DE:AD:BE:EF:00:11
+LANGUAGE=1
+COLORMODE=0
+CLOCK=2020-01-01

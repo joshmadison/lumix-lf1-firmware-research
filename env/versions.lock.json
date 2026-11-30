@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "purpose": "Pinned versions to reproduce the MN10300/AM33-2 emulation dev environment for LF1 firmware research.",
+  "host": {
+    "os": "linux",
+    "arch": "x86_64",
+    "compiler": "gcc 13.3.0",
+    "note": "ephemeral cloud container; not the user's PC"
+  },
+  "gnu_toolchain": {
+    "package": "gdb",
+    "version": "16.3",
+    "archive_url": "https://ftp.gnu.org/gnu/gdb/gdb-16.3.tar.xz",
+    "archive_sha256": "bcfcd095528a987917acf9fff3f1672181694926cc18d609c99d0042c00224c5",
+    "configure": "--target=mn10300-elf --disable-gdb --disable-gdbserver --enable-sim --disable-nls --disable-werror --without-python --without-guile --without-debuginfod --without-zstd",
+    "make": "make -j2 all-sim MAKEINFO=true"
+  },
+  "research_repo": {
+    "url": "https://github.com/flickering-star/lumix-firmware-research",
+    "commit": "645156c1f31f6c17fb6cf54653f9c95a77eae7cd",
+    "build_driver": "tools/mn103_simulator/build.py",
+    "license": "GPL-3.0-or-later"
+  },
+  "portability_fix": {
+    "issue": "runner.c uses getline() under -std=c11; glibc needs a feature-test macro",
+    "fix": "add -D_GNU_SOURCE to the final harness compile (compiler flag only; repo source unmodified)"
+  },
+  "artifacts": {
+    "harness_sha256": "2233e09aba7acb02d8b3c6b9dfeabdf9c1b0ac77f5b93d4b354e66077f9d684b",
+    "gnu_run_sha256": "22baed3c89ffb8de5aff0c45d782ff0e842a15ae0edd6497a03a742e9b6e1d6a"
+  },
+  "validation": {
+    "selftest": "tools/emulator_selftest.py",
+    "checks": [
+      "nop6 PC-advance",
+      "mov imm datapath",
+      "signed sign-extension"
+    ]
+  },
+  "public_test_suite": {
+    "command": "PYTHONPATH=. python3 -m unittest discover -s tests",
+    "result": "108 passed, 42 skipped (private fixtures), 3 errors (2 need GM5__V11.bin firmware, 1 needs clang+ASan)"
+  }
+}
