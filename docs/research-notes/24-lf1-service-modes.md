@@ -1,6 +1,6 @@
 # 24 — LF1 Service Modes, Diagnostics, ROM Backup & Read-Path Reality
 
-**Reviewed: 2026-11-30 (Phase 6A, increment 3).** Current project state: LF1 decryption is unresolved (FC-5.2 unmet). Cipher, key location, `param` semantics, LF1 ISA and signature enforcement remain unconfirmed. Failed candidates exclude only tested combinations; TZ40 cipher probes do not prove the LF1 cipher. TZ6 formats and patch demonstrations are reference results, not LF1-native capabilities. See [current baseline](00-CONSOLIDATED-BASELINE.md) and [index](INDEX.md). Historical proposals below are superseded wherever they conflict with that baseline; no camera action is authorized by this document.
+**Reviewed: 2026-11-30 (Phase 6A, increment 3).** Current project state: LF1 decryption is unresolved (FC-5.2 unmet). Cipher, key location, `param` semantics, LF1 ISA and signature enforcement remain unconfirmed. Failed candidates exclude only tested combinations; TZ40 cipher probes do not prove the LF1 cipher. TZ6 formats and patch demonstrations are reference results, not LF1-native capabilities. See [current baseline](00-CONSOLIDATED-BASELINE.md) and [index](../README.md). Historical proposals below are superseded wherever they conflict with that baseline; no camera action is authorized by this document.
 
 **Source:** DMC-LF1 Service Manual DSC1306020CE. Page-cited. **[C]** confirmed from the LF1 manual. This resolves the Phase-5B service-mode unknowns with **LF1-specific** documentation (no cross-model guessing).
 

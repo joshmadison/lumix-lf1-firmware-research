@@ -20,7 +20,7 @@ Reviewed: 2026-11-30, Phase 6A increment 3. This is the current interpretation o
 | Tooling | First reference implementations for all seven Phase-6A priorities present; no LF1-native execution, color-table mapping or deployable patch established | 31-33, tools/ |
 | Digest mismatch classifier | `provisioned/device-specific` is a tool hypothesis label, not proof of provisioning, a secret, or key location | 32, resource explorer |
 
-Current Windows verification: 62 discovered tests, 61 pass, one sandbox hardlink skip, zero errors or failures on bundled Python 3.12.14 with the TZ6 reference enabled. See [STATUS](../STATUS.md).
+Current Windows verification: 62 discovered tests, 61 pass, one sandbox hardlink skip, zero errors or failures on bundled Python 3.12.14 with the TZ6 reference enabled. See STATUS.
 
 Next: repair validation setup; pin TZ6 entry/runtime map for CFG; decode reference OSD leaf pixels. Owner USB/ROM-BACKUP data is optional characterization, not an established key path. Goals 1-3 remain blocked and undemonstrated, not proven impossible.
 

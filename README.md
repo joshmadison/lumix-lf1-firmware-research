@@ -24,7 +24,7 @@ flowchart LR
     style F stroke-dasharray: 5 5
 ```
 
-- **Lock 1 — Encryption.** The main firmware modules are AES-encrypted. The key is **not** in the
+- **Lock 1 — Encryption.** The main firmware modules are encrypted (a CBC-mode block cipher of the **AES family** — though AES is not strictly proven for the LF1). The key is **not** in the
   distributed `.bin`; it lives on the device. It can't be brute-forced (AES-128 ≈ 3.4×10³⁸ keys) and
   can't be derived from the file. Realistically it can only be **read out of a running camera** over an
   (undocumented) service interface — the LF1's documented service surface exposes no such path

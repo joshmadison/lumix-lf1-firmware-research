@@ -1,11 +1,23 @@
 # 02 — UPD Container Structure
 
-**Reviewed: 2026-11-30 (Phase 6A, increment 3).** Current project state: LF1 decryption is unresolved (FC-5.2 unmet). Cipher, key location, `param` semantics, LF1 ISA and signature enforcement remain unconfirmed. Failed candidates exclude only tested combinations; TZ40 cipher probes do not prove the LF1 cipher. TZ6 formats and patch demonstrations are reference results, not LF1-native capabilities. See [current baseline](00-CONSOLIDATED-BASELINE.md) and [index](INDEX.md). Historical proposals below are superseded wherever they conflict with that baseline; no camera action is authorized by this document.
+**Reviewed: 2026-11-30 (Phase 6A, increment 3).** Current project state: LF1 decryption is unresolved (FC-5.2 unmet). Cipher, key location, `param` semantics, LF1 ISA and signature enforcement remain unconfirmed. Failed candidates exclude only tested combinations; TZ40 cipher probes do not prove the LF1 cipher. TZ6 formats and patch demonstrations are reference results, not LF1-native capabilities. See [current baseline](00-CONSOLIDATED-BASELINE.md) and [index](../README.md). Historical proposals below are superseded wherever they conflict with that baseline; no camera action is authorized by this document.
 
 > **Phase-5E correction (see `findings/27`):** `word8`/`0x20`=4 is a **generation-wide constant** (FT5/TS5/TZ40), not an LF1 selector; `0x024` is a **BCD build stamp** (LF1 V1.2 = 03-28 14:19); the 64-byte block @0x220 is a **random-per-build 'maybe-signature', not a confirmed ECDSA signature**. Validated vs public TZ40_V13.bin.
 
 
 **Confidence: CONFIRMED** (direct parse of the LF1 image, this study)
+
+## Container layout at a glance
+
+```mermaid
+flowchart TB
+    H0["0x000 - Header (0x200 bytes)<br/>magic 'UPD' - model 'LF1' - version - date - payload size"]
+    P["0x200 - 'panasonic' block (160 bytes)<br/>+ 64-byte auth field (maybe-signature)"]
+    H1["0x2A0 - Header copy + region table<br/>92-byte entries, ends at 0xB8C"]
+    R["0x200+ - 24 region payloads<br/>type 3 = encrypted - type 2 = plaintext"]
+    H0 --> P --> H1 --> R
+    R --> MAP["Load-address memory map<br/>boot 0x0 - program 0x80000 - armcode 0xB20000<br/>GUI osdover/osddata/packfile at 0xFE0000+<br/>auth + Wi-Fi EEPROM at 0x2120000+"]
+```
 
 ## Container
 - Magic `UPD\0` (`0x55 0x50 0x44 0x00`) at offset `0x000`; model tag `LF1\0`.

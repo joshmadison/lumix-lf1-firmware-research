@@ -1,6 +1,6 @@
 # 20 - LF1 decryption investigation (FC-5.2)
 
-Updated: 2026-11-30. Current evidence supersedes the earlier key-residency and offline-impossibility narrative. Detailed new experiment record: [34](34-firmware-access-validation.md).
+Updated: 2026-11-30. Current evidence supersedes the earlier key-residency and offline-impossibility narrative. Detailed new experiment record: 34.
 
 **FC-5.2 is unmet.** A success requires the SHA-256 of a complete decoded LF1 region to equal its stored directory digest. That digest interpretation is supported by all eight clear LF1 regions and reference-model evidence; it has not yet received an encrypted LF1 positive control.
 
