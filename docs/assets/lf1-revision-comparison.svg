@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 335" role="img" aria-labelledby="title desc">
+<title id="title">Measured LF1 revision comparison</title><desc id="desc">Ten protected entries retained the declared digest; six changed it. All sixteen changed their stored hash and parameter.</desc>
+<rect x="0" y="0" width="960" height="335" rx="20" fill="#171c20"/>
+<g font-family="system-ui, sans-serif">
+<text x="28" y="50" font-size="25" fill="#f4f0e6">LF1 V1.1 → V1.2</text>
+<text x="28" y="84" font-size="16" fill="#adbbb7">All 16 protected entries changed their stored SHA-256 and parameter.</text>
+<text x="28" y="129" font-size="19" fill="#8fb8a5">10 · Declared digest unchanged</text>
+<text x="28" y="163" font-size="15" fill="#f4f0e6">boot</text>
+<text x="28" y="189" font-size="15" fill="#f4f0e6">postboot3</text>
+<text x="28" y="215" font-size="15" fill="#f4f0e6">postboot4</text>
+<text x="28" y="241" font-size="15" fill="#f4f0e6">eep_ow_a</text>
+<text x="28" y="267" font-size="15" fill="#f4f0e6">eep_ow_b</text>
+<text x="243" y="163" font-size="15" fill="#f4f0e6">eep_adj</text>
+<text x="243" y="189" font-size="15" fill="#f4f0e6">eep_fix</text>
+<text x="243" y="215" font-size="15" fill="#f4f0e6">opedata</text>
+<text x="243" y="241" font-size="15" fill="#f4f0e6">osddata</text>
+<text x="243" y="267" font-size="15" fill="#f4f0e6">packfile</text>
+<text x="510" y="129" font-size="19" fill="#d5b97a">6 · Declared digest changed</text>
+<text x="510" y="163" font-size="15" fill="#f4f0e6">program</text>
+<text x="510" y="189" font-size="15" fill="#f4f0e6">postboot1</text>
+<text x="510" y="215" font-size="15" fill="#f4f0e6">postboot2</text>
+<text x="510" y="241" font-size="15" fill="#f4f0e6">postboot5</text>
+<text x="510" y="267" font-size="15" fill="#f4f0e6">armcode</text>
+<text x="725" y="163" font-size="15" fill="#f4f0e6">osdover</text>
+<text x="28" y="306" font-size="14" fill="#adbbb7">The eight clear entries are unchanged. Protected digest input remains unverified.</text>
+</g></svg>

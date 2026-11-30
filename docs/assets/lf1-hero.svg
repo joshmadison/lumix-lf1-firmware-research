@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 445" role="img" aria-labelledby="title desc">
+<title id="title">LF1 OS — Panasonic Lumix DMC-LF1</title><desc id="desc">Independent firmware research with a conceptual camera interface. The original vector drawing depicts a compact camera with an electronic viewfinder, rear screen and physical controls.</desc>
+<rect width="960" height="445" rx="24" fill="#171c20"/>
+<g font-family="system-ui, sans-serif">
+<text x="56" y="150" font-size="72" font-weight="650" fill="#f4f0e6">LF1 OS</text>
+<text x="58" y="200" font-size="26" fill="#ece7db">Panasonic Lumix DMC-LF1</text>
+<text x="58" y="238" font-size="19" fill="#b7c1bc">Independent firmware research</text>
+<path d="M58 276h76" stroke="#d5b97a" stroke-width="3"/>
+<text x="58" y="329" font-size="15" fill="#b7c1bc">Design concept</text>
+<rect x="505" y="114" width="393" height="220" rx="25" fill="#282f32" stroke="#64716d" stroke-width="2"/>
+<rect x="793" y="101" width="60" height="17" rx="5" fill="#64716d"/>
+<rect x="525" y="126" width="55" height="27" rx="6" fill="#13181b" stroke="#64716d"/>
+<rect x="533" y="132" width="33" height="14" rx="3" fill="#455754"/>
+<rect x="536" y="158" width="216" height="162" rx="6" fill="#101416"/>
+<rect x="542" y="164" width="204" height="150" rx="3" fill="#2c3e3d"/>
+<path d="M542 264l51-44 35 17 56-51 62 52v76H542z" fill="#49635a"/>
+<path d="M542 277l61-24 41 5 55-22 47 28v50H542z" fill="#627569"/>
+<path d="M627 216h-7v7m44-7h7v7m-51 14v7h7m37 0h7v-7" fill="none" stroke="#eddfae" stroke-width="1.4"/>
+<rect x="542" y="164" width="204" height="22" fill="#101416"/>
+<rect x="542" y="291" width="204" height="23" fill="#101416"/>
+<g font-size="11" fill="#f4f0e6"><text x="549" y="179">A</text><text x="571" y="179">1/250</text><text x="618" y="179">F4.0</text><text x="694" y="179">ISO 400</text><text x="549" y="306" fill="#eddfae">Everyday 400</text><text x="680" y="306">RAW + JPEG</text></g>
+<g fill="#13181b" stroke="#65726d"><circle cx="812" cy="167" r="11"/><circle cx="864" cy="167" r="8"/><circle cx="835" cy="233" r="37"/><circle cx="835" cy="233" r="15"/><circle cx="812" cy="296" r="10"/><circle cx="859" cy="296" r="10"/></g>
+<path d="M835 203v9m0 42v9m-30-30h9m42 0h9" fill="none" stroke="#9aa69f"/>
+</g></svg>

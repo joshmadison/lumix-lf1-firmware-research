@@ -1,0 +1,260 @@
+[
+  {
+    "name": "Neutral",
+    "working_space": "srgb",
+    "pipeline": []
+  },
+  {
+    "name": "Everyday 400",
+    "working_space": "srgb",
+    "pipeline": [
+      {
+        "op": "white_balance",
+        "gains": [
+          1.035,
+          1.01,
+          0.965
+        ]
+      },
+      {
+        "op": "tone_curve",
+        "points": [
+          [
+            0,
+            0.025
+          ],
+          [
+            0.25,
+            0.27
+          ],
+          [
+            0.65,
+            0.67
+          ],
+          [
+            1,
+            0.94
+          ]
+        ]
+      },
+      {
+        "op": "saturation",
+        "factor": 0.92
+      }
+    ]
+  },
+  {
+    "name": "Documentary",
+    "working_space": "srgb",
+    "pipeline": [
+      {
+        "op": "tone_curve",
+        "points": [
+          [
+            0,
+            0.015
+          ],
+          [
+            0.5,
+            0.48
+          ],
+          [
+            1,
+            0.96
+          ]
+        ]
+      },
+      {
+        "op": "saturation",
+        "factor": 0.73
+      }
+    ]
+  },
+  {
+    "name": "Classic Negative",
+    "working_space": "srgb",
+    "pipeline": [
+      {
+        "op": "white_balance",
+        "gains": [
+          1.09,
+          1,
+          0.89
+        ]
+      },
+      {
+        "op": "tone_curve",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.28,
+            0.22
+          ],
+          [
+            0.65,
+            0.72
+          ],
+          [
+            1,
+            0.98
+          ]
+        ]
+      },
+      {
+        "op": "saturation",
+        "factor": 0.87
+      }
+    ]
+  },
+  {
+    "name": "Summer 100",
+    "working_space": "srgb",
+    "pipeline": [
+      {
+        "op": "white_balance",
+        "gains": [
+          1.035,
+          1.005,
+          0.985
+        ]
+      },
+      {
+        "op": "tone_curve",
+        "points": [
+          [
+            0,
+            0.005
+          ],
+          [
+            0.3,
+            0.28
+          ],
+          [
+            0.7,
+            0.74
+          ],
+          [
+            1,
+            0.99
+          ]
+        ]
+      },
+      {
+        "op": "saturation",
+        "factor": 1.23
+      }
+    ]
+  },
+  {
+    "name": "Soft Portrait",
+    "working_space": "srgb",
+    "pipeline": [
+      {
+        "op": "white_balance",
+        "gains": [
+          1.075,
+          1.01,
+          0.985
+        ]
+      },
+      {
+        "op": "tone_curve",
+        "points": [
+          [
+            0,
+            0.075
+          ],
+          [
+            0.35,
+            0.4
+          ],
+          [
+            0.65,
+            0.7
+          ],
+          [
+            1,
+            0.95
+          ]
+        ]
+      },
+      {
+        "op": "saturation",
+        "factor": 0.72
+      }
+    ]
+  },
+  {
+    "name": "Mono 400",
+    "working_space": "srgb",
+    "pipeline": [
+      {
+        "op": "tone_curve",
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            0.38,
+            0.31
+          ],
+          [
+            0.7,
+            0.77
+          ],
+          [
+            1,
+            0.99
+          ]
+        ]
+      },
+      {
+        "op": "saturation",
+        "factor": 0
+      }
+    ]
+  },
+  {
+    "name": "Night Cinema",
+    "working_space": "srgb",
+    "pipeline": [
+      {
+        "op": "white_balance",
+        "gains": [
+          0.83,
+          1.025,
+          1.2
+        ]
+      },
+      {
+        "op": "tone_curve",
+        "points": [
+          [
+            0,
+            0.025
+          ],
+          [
+            0.35,
+            0.28
+          ],
+          [
+            0.68,
+            0.67
+          ],
+          [
+            1,
+            0.96
+          ]
+        ]
+      },
+      {
+        "op": "saturation",
+        "factor": 0.85
+      }
+    ]
+  }
+]

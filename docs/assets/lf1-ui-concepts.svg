@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 438" role="img" aria-labelledby="title desc">
+<title id="title">LF1 OS interface concepts</title>
+<desc id="desc">Two wireframes show a proposed shooting display and a film recipe quick menu.</desc>
+<rect width="960" height="438" rx="24" fill="#171c20"/>
+<g font-family="system-ui, sans-serif">
+<text x="40" y="58" font-size="27" font-weight="650" fill="#f4f0e6">LF1 OS</text>
+<text x="920" y="53" text-anchor="end" font-size="15" fill="#adbbb7">Design concepts</text>
+<g fill="#0d1113" stroke="#495653" stroke-width="2">
+<rect x="40" y="74" width="420" height="315" rx="15"/>
+<rect x="500" y="74" width="420" height="315" rx="15"/>
+</g>
+<path d="M56 132h388v186H56z" fill="#283335"/>
+<path d="M56 283l92-83 62 45 82-76 152 127v22H56Z" fill="#3b514e"/>
+<path d="M56 303l92-23 90 11 85-35 121 25v37H56Z" fill="#597064"/>
+<path d="M223 208h-10v10m55-10h10v10m-65 25v10h10m55-10v10h-10" fill="none" stroke="#e0d5a8" stroke-width="2"/>
+<g font-size="16" fill="#e8ece9">
+<text x="62" y="116">A</text><text x="103" y="116">1/250</text><text x="182" y="116">F4.0</text><text x="433" y="116" text-anchor="end">ISO 400</text>
+<text x="62" y="349" fill="#ead9a7">Everyday 400</text><text x="433" y="349" text-anchor="end">RAW + JPEG</text>
+<text x="524" y="119" font-weight="650">Quick menu</text><text x="897" y="119" text-anchor="end" fill="#adbbb7">Film recipe</text>
+</g>
+<rect x="520" y="139" width="380" height="48" rx="8" fill="#e6d5a1"/>
+<g font-size="16">
+<text x="537" y="169" font-weight="650" fill="#19201f">Everyday 400</text><text x="883" y="169" text-anchor="end" fill="#353c33">Selected</text>
+<text x="537" y="219" fill="#e8ece9">Soft Portrait</text><text x="537" y="263" fill="#e8ece9">Mono 400</text>
+<text x="537" y="307" fill="#e8ece9">Stock color</text>
+<text x="537" y="350" fill="#adbbb7">Adjust recipe</text>
+</g>
+<g fill="#adbbb7" font-size="17">
+<text x="40" y="407">Shooting display</text><text x="500" y="407">Recipe selection</text>
+</g>
+</g>
+</svg>

@@ -40,3 +40,5 @@ evidence and a confidence label: **[C]** confirmed for the named camera or tool 
 ## Feasibility & what's open
 - [26 — Feasibility without decryption](research-notes/26-feasibility-without-decryption.md) — documented controls and unresolved implementation paths.
 - [08 — Open questions](research-notes/08-open-questions.md) — open technical questions.
+
+[Research figures](figures.md) include a measured module map, entropy values and the LF1 revision comparison.

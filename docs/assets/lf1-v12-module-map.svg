@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 802" role="img" aria-labelledby="title desc">
+<title id="title">Measured LF1 V1.2 module map</title><desc id="desc">All 24 modules, with offsets, byte sizes and measured entropy. Green denotes flag 2; warm gold denotes flag 3.</desc>
+<rect x="0" y="0" width="960" height="802" rx="20" fill="#171c20"/>
+<g font-family="system-ui, sans-serif">
+<text x="28" y="48" font-size="25" fill="#f4f0e6">LF1 V1.2 module map</text>
+<text x="28" y="81" font-size="15" fill="#f4f0e6">Region</text>
+<text x="178" y="81" font-size="15" fill="#f4f0e6">Absolute file offset (MiB)</text>
+<text x="696" y="81" font-size="15" fill="#f4f0e6">Size (KiB)</text>
+<text x="805" y="81" font-size="15" fill="#f4f0e6">Entropy (bits/byte)</text>
+<rect x="178.0" y="94" width="1" height="585" rx="0" fill="#45524f"/>
+<text x="178.0" y="703" font-size="13" fill="#adbbb7">0</text>
+<rect x="263.29561758406146" y="94" width="1" height="585" rx="0" fill="#45524f"/>
+<text x="263.29561758406146" y="703" font-size="13" fill="#adbbb7">5</text>
+<rect x="348.5912351681229" y="94" width="1" height="585" rx="0" fill="#45524f"/>
+<text x="348.5912351681229" y="703" font-size="13" fill="#adbbb7">10</text>
+<rect x="433.8868527521844" y="94" width="1" height="585" rx="0" fill="#45524f"/>
+<text x="433.8868527521844" y="703" font-size="13" fill="#adbbb7">15</text>
+<rect x="519.1824703362458" y="94" width="1" height="585" rx="0" fill="#45524f"/>
+<text x="519.1824703362458" y="703" font-size="13" fill="#adbbb7">20</text>
+<rect x="604.4780879203074" y="94" width="1" height="585" rx="0" fill="#45524f"/>
+<text x="604.4780879203074" y="703" font-size="13" fill="#adbbb7">25</text>
+<text x="28" y="119" font-size="14" fill="#d5b97a">boot</text>
+<rect x="178.04997790092816" y="108" width="0.5330976099003841" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="119" font-size="14" fill="#f4f0e6">32</text>
+<text x="805" y="119" font-size="14" fill="#f4f0e6">7.9944</text>
+<text x="28" y="143" font-size="14" fill="#d5b97a">program</text>
+<rect x="178.58307551082854" y="132" width="110.3845238499983" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="143" font-size="14" fill="#f4f0e6">6,626</text>
+<text x="805" y="143" font-size="14" fill="#f4f0e6">8.0</text>
+<text x="28" y="167" font-size="14" fill="#8fb8a5">storage</text>
+<rect x="288.96759936082685" y="156" width="0.0" height="12" rx="0" fill="#8fb8a5"/>
+<text x="696" y="167" font-size="14" fill="#f4f0e6">0</text>
+<text x="805" y="167" font-size="14" fill="#f4f0e6">Empty</text>
+<text x="28" y="191" font-size="14" fill="#d5b97a">postboot1</text>
+<rect x="288.96759936082685" y="180" width="19.12487675517628" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="191" font-size="14" fill="#f4f0e6">1,148</text>
+<text x="805" y="191" font-size="14" fill="#f4f0e6">7.9998</text>
+<text x="28" y="215" font-size="14" fill="#d5b97a">postboot2</text>
+<rect x="308.0924761160031" y="204" width="10.428721993676266" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="215" font-size="14" fill="#f4f0e6">626</text>
+<text x="805" y="215" font-size="14" fill="#f4f0e6">7.9997</text>
+<text x="28" y="239" font-size="14" fill="#d5b97a">postboot3</text>
+<rect x="318.5211981096794" y="228" width="0.03331860061877401" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="239" font-size="14" fill="#f4f0e6">2</text>
+<text x="805" y="239" font-size="14" fill="#f4f0e6">7.9043</text>
+<text x="28" y="263" font-size="14" fill="#d5b97a">postboot4</text>
+<rect x="318.5545167102982" y="252" width="5.830755108285452" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="263" font-size="14" fill="#f4f0e6">350</text>
+<text x="805" y="263" font-size="14" fill="#f4f0e6">7.9994</text>
+<text x="28" y="287" font-size="14" fill="#d5b97a">postboot5</text>
+<rect x="324.38527181858365" y="276" width="8.79611056335634" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="287" font-size="14" fill="#f4f0e6">528</text>
+<text x="805" y="287" font-size="14" fill="#f4f0e6">7.9997</text>
+<text x="28" y="311" font-size="14" fill="#8fb8a5">post_spare</text>
+<rect x="333.18138238193995" y="300" width="6.963587529323768" height="12" rx="0" fill="#8fb8a5"/>
+<text x="696" y="311" font-size="14" fill="#f4f0e6">418</text>
+<text x="805" y="311" font-size="14" fill="#f4f0e6">-0.0</text>
+<text x="28" y="335" font-size="14" fill="#d5b97a">armcode</text>
+<rect x="340.14496991126373" y="324" width="68.23649406724917" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="335" font-size="14" fill="#f4f0e6">4,096</text>
+<text x="805" y="335" font-size="14" fill="#f4f0e6">8.0</text>
+<text x="28" y="359" font-size="14" fill="#d5b97a">eep_ow_a</text>
+<rect x="408.3814639785129" y="348" width="0.13327440247509603" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="359" font-size="14" fill="#f4f0e6">8</text>
+<text x="805" y="359" font-size="14" fill="#f4f0e6">7.9778</text>
+<text x="28" y="383" font-size="14" fill="#d5b97a">eep_ow_b</text>
+<rect x="408.514738380988" y="372" width="0.13327440247509603" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="383" font-size="14" fill="#f4f0e6">8</text>
+<text x="805" y="383" font-size="14" fill="#f4f0e6">7.9804</text>
+<text x="28" y="407" font-size="14" fill="#d5b97a">eep_adj</text>
+<rect x="408.64801278346306" y="396" width="0.19991160371264408" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="407" font-size="14" fill="#f4f0e6">12</text>
+<text x="805" y="407" font-size="14" fill="#f4f0e6">7.9843</text>
+<text x="28" y="431" font-size="14" fill="#d5b97a">eep_fix</text>
+<rect x="408.84792438717574" y="420" width="0.33318600618774014" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="431" font-size="14" fill="#f4f0e6">20</text>
+<text x="805" y="431" font-size="14" fill="#f4f0e6">7.992</text>
+<text x="28" y="455" font-size="14" fill="#8fb8a5">history</text>
+<rect x="409.1811103933635" y="444" width="2.1323904396015365" height="12" rx="0" fill="#8fb8a5"/>
+<text x="696" y="455" font-size="14" fill="#f4f0e6">128</text>
+<text x="805" y="455" font-size="14" fill="#f4f0e6">-0.0</text>
+<text x="28" y="479" font-size="14" fill="#d5b97a">opedata</text>
+<rect x="411.313500832965" y="468" width="2.665488049501921" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="479" font-size="14" fill="#f4f0e6">160</text>
+<text x="805" y="479" font-size="14" fill="#f4f0e6">7.9989</text>
+<text x="28" y="503" font-size="14" fill="#d5b97a">osdover</text>
+<rect x="413.978988882467" y="492" width="89.56039846326455" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="503" font-size="14" fill="#f4f0e6">5,376</text>
+<text x="805" y="503" font-size="14" fill="#f4f0e6">8.0</text>
+<text x="28" y="527" font-size="14" fill="#d5b97a">osddata</text>
+<rect x="503.5393873457315" y="516" width="67.70339645734879" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="527" font-size="14" fill="#f4f0e6">4,064</text>
+<text x="805" y="527" font-size="14" fill="#f4f0e6">8.0</text>
+<text x="28" y="551" font-size="14" fill="#d5b97a">packfile</text>
+<rect x="571.2427838030803" y="540" width="93.82517934246762" height="12" rx="0" fill="#d5b97a"/>
+<text x="696" y="551" font-size="14" fill="#f4f0e6">5,632</text>
+<text x="805" y="551" font-size="14" fill="#f4f0e6">8.0</text>
+<text x="28" y="575" font-size="14" fill="#8fb8a5">ninsho_fc1</text>
+<rect x="665.0679631455479" y="564" width="0.26654880495019206" height="12" rx="0" fill="#8fb8a5"/>
+<text x="696" y="575" font-size="14" fill="#f4f0e6">16</text>
+<text x="805" y="575" font-size="14" fill="#f4f0e6">0.0151</text>
+<text x="28" y="599" font-size="14" fill="#8fb8a5">ninsho_fc2</text>
+<rect x="665.3345119504982" y="588" width="1.8658416346513447" height="12" rx="0" fill="#8fb8a5"/>
+<text x="696" y="599" font-size="14" fill="#f4f0e6">112</text>
+<text x="805" y="599" font-size="14" fill="#f4f0e6">5.831</text>
+<text x="28" y="623" font-size="14" fill="#8fb8a5">avchd_info</text>
+<rect x="667.2003535851494" y="612" width="0.26654880495019206" height="12" rx="0" fill="#8fb8a5"/>
+<text x="696" y="623" font-size="14" fill="#f4f0e6">16</text>
+<text x="805" y="623" font-size="14" fill="#f4f0e6">-0.0</text>
+<text x="28" y="647" font-size="14" fill="#8fb8a5">eep_net_a</text>
+<rect x="667.4669023900997" y="636" width="0.26654880495019206" height="12" rx="0" fill="#8fb8a5"/>
+<text x="696" y="647" font-size="14" fill="#f4f0e6">16</text>
+<text x="805" y="647" font-size="14" fill="#f4f0e6">-0.0</text>
+<text x="28" y="671" font-size="14" fill="#8fb8a5">eep_net_b</text>
+<rect x="667.7334511950498" y="660" width="0.26654880495019206" height="12" rx="0" fill="#8fb8a5"/>
+<text x="696" y="671" font-size="14" fill="#f4f0e6">16</text>
+<text x="805" y="671" font-size="14" fill="#f4f0e6">-0.0</text>
+<text x="28" y="744" font-size="15" fill="#8fb8a5">Flag 2 · stored bytes verified</text>
+<text x="319" y="744" font-size="15" fill="#d5b97a">Flag 3 · protected</text>
+<text x="28" y="774" font-size="14" fill="#adbbb7">Module extents use a linear byte scale. Very small modules may be subpixel.</text>
+</g></svg>

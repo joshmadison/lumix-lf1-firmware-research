@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 222" role="img" aria-labelledby="title desc">
+<title id="title">LF1 V1.2 firmware region counts</title>
+<desc id="desc">Of 24 directory regions, 8 match the stored-byte digest and 16 are protected. Zero protected regions have a verified decode.</desc>
+<rect width="960" height="222" rx="22" fill="#171c20"/>
+<g font-family="system-ui, sans-serif" fill="#f4f0e6">
+<text x="36" y="52" font-size="24" font-weight="650">24 directory regions</text>
+<text x="924" y="51" text-anchor="end" font-size="19" fill="#ead9a7">0 / 16 protected regions verified decoded</text>
+<rect x="36" y="83" width="888" height="37" rx="7" fill="#d5b97a"/>
+<path d="M43 83h289v37H43a7 7 0 0 1-7-7V90a7 7 0 0 1 7-7z" fill="#8fb8a5"/>
+<path d="M332 83v37" stroke="#171c20" stroke-width="2"/>
+<text x="36" y="158" font-size="19">8 stored-byte digests verified</text>
+<text x="356" y="158" font-size="19">16 protected regions</text>
+<text x="36" y="195" font-size="15" fill="#adbbb7">Grouped by region count. Bar length does not represent file size or offset.</text>
+</g>
+</svg>
