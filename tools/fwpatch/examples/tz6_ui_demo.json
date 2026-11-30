@@ -1,0 +1,8 @@
+{
+  "name": "TZ6 UI demo: MENU -> MEN1",
+  "target_model": "TZ6",
+  "target_version": "1.30",
+  "operations": [
+    {"op": "u16_string_replace", "module": "osddata", "find": "MENU", "replace": "MEN1"}
+  ]
+}

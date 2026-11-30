@@ -1,0 +1,14 @@
+{
+  "name": "B&W Red Filter",
+  "version": 1,
+  "working_space": "srgb",
+  "description": "Monochrome via channel mixer weighted to red (darkens skies, brightens skin). Reference prototype only.",
+  "pipeline": [
+    {"op": "channel_mixer", "matrix": [[0.80, 0.18, 0.02],
+                                        [0.80, 0.18, 0.02],
+                                        [0.80, 0.18, 0.02]]},
+    {"op": "contrast", "factor": 1.15, "pivot": 0.5},
+    {"op": "tone_curve", "channel": "luma",
+     "points": [[0.0, 0.0], [0.3, 0.26], [0.7, 0.78], [1.0, 1.0]]}
+  ]
+}

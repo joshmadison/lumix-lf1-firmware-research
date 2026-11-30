@@ -1,0 +1,13 @@
+{
+  "name": "Classic Warm",
+  "version": 1,
+  "working_space": "srgb",
+  "description": "Warm, slightly lifted shadows, gentle S-curve, modest saturation. Reference prototype only.",
+  "pipeline": [
+    {"op": "white_balance", "gains": [1.06, 1.0, 0.92]},
+    {"op": "tone_curve", "channel": "luma",
+     "points": [[0.0, 0.03], [0.25, 0.22], [0.5, 0.52], [0.75, 0.82], [1.0, 0.98]]},
+    {"op": "saturation", "factor": 1.12},
+    {"op": "contrast", "factor": 1.08, "pivot": 0.5}
+  ]
+}
