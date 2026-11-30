@@ -19,4 +19,4 @@ jobs:
           pip install -r requirements.txt
       - name: Run test suite
         run: |
-          PYTHON=python bash tests/run_all.sh
+          python -I -m unittest discover -s tests -v
