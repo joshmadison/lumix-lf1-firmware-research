@@ -17,6 +17,7 @@ evidence and a confidence label: **[C]** confirmed for the named camera or tool 
 - [04 — Authentication fields](research-notes/04-authentication-fields.md) — the per-module `param` field and the candidate signature block.
 
 ## Encryption & decryption
+- [35 — `lumix-upd-toolkit` evaluation and LF1 applicability](research-notes/35-upd-mode2-toolkit-comparison.md) — reproduces the toolkit's UPD Mode 2 decode on a reference model and shows the LF1 is a newer generation it does not decode.
 - [03 — Encryption analysis](research-notes/03-encryption-analysis.md) — statistical evidence for protection and the limits of cipher identification.
 - [20 — Decryption investigation](research-notes/20-decryption-investigation.md) — the unmet success criterion, positive controls, and bounded negative results.
 
