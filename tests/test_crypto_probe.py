@@ -56,6 +56,8 @@ class NativeControls(unittest.TestCase):
 
     def test_native_matches_nist_and_five_round_known_answer(self):
         self.assertEqual(self.codec.cbc_decrypt(CIPHER,KEY,IV,10),PLAIN)
+        # public GM1 (different model) key, published upstream; used only as a
+        # 5-round-AES known-answer positive control. NOT the LF1 key.
         k=bytes.fromhex('350481b566d22d5b89dc46775e644622')
         ct=bytes.fromhex('147069b0d8d7a35b439688d2b8e59278')
         self.assertEqual(self.codec.ecb_decrypt(ct,k,5).hex(),

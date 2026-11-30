@@ -25,9 +25,13 @@ def candidates(data, regions):
     def add(label, key):
         if len(key) == 16:
             out.setdefault(key, []).append(label)
-    historical = json.loads((ROOT/'findings/data/fc5_2_results.json').read_text())
-    for i, value in enumerate(historical['keys_tested']):
-        add('historical-public-key-%d' % i, bytes.fromhex(value.split()[0]))
+    # Optional historical dataset (present in the full research tree, not in the
+    # public repo). Degrade gracefully when it is absent.
+    hist_path = ROOT / 'findings' / 'data' / 'fc5_2_results.json'
+    if hist_path.exists():
+        historical = json.loads(hist_path.read_text())
+        for i, value in enumerate(historical.get('keys_tested', [])):
+            add('historical-public-key-%d' % i, bytes.fromhex(value.split()[0]))
     add('public-five-round-KAT-key', bytes.fromhex('350481b566d22d5b89dc46775e644622'))
     for r in regions:
         add(r['name']+':param', r['iv1'])

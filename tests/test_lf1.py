@@ -7,8 +7,13 @@ sys.path.insert(0, os.path.join(ROOT,'tools'))
 BIN=os.environ.get('LF1_BIN', os.path.join(ROOT,'firmware','original','LF1__V12.bin'))
 import lf1_container, dyc0_parse
 
+_HAVE_FW = os.path.exists(BIN)
+_needs_fw = unittest.skipUnless(_HAVE_FW,
+    'LF1 firmware not present; set LF1_BIN=/path/to/LF1__V12.bin to run these')
+
 SHA256='f0adea71f51a4784d5eb40a75229b37120b1a215ac3273bec1fcb0c8ae9e21ff'
 
+@_needs_fw
 class TestIntegrity(unittest.TestCase):
     def setUp(self): self.d=open(BIN,'rb').read()
     def test_original_hash(self):
@@ -16,6 +21,7 @@ class TestIntegrity(unittest.TestCase):
     def test_magic_model(self):
         self.assertEqual(self.d[:4], b'UPD\0'); self.assertEqual(self.d[12:16], b'LF1\0')
 
+@_needs_fw
 class TestContainer(unittest.TestCase):
     def setUp(self): self.o=lf1_container.parse(BIN)
     def test_region_count(self): self.assertEqual(self.o['region_count'], 24)
@@ -32,6 +38,7 @@ class TestContainer(unittest.TestCase):
         self.assertEqual(self.o['sig_block']['tag'],'panasonic')
         self.assertEqual(self.o['sig_block']['sig64_nonzero'],64)
 
+@_needs_fw
 class TestDYC0(unittest.TestCase):
     def setUp(self):
         d=open(BIN,'rb').read(); self.blk=dyc0_parse.find_region(d,'ninsho_fc2')

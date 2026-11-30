@@ -17,6 +17,9 @@ spec=importlib.util.spec_from_file_location('patch_real',ROOT/'tools/fwpatch/eng
 patch=importlib.util.module_from_spec(spec);spec.loader.exec_module(patch)
 
 
+_FW = ROOT/'firmware/original/LF1__V12.bin'
+@unittest.skipUnless(_FW.exists(),
+    'LF1 firmware not present; place it at firmware/original/LF1__V12.bin to run')
 class RealOffsets(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
