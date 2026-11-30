@@ -1,28 +1,15 @@
-# Normal-mode USB descriptor collection (LF1) — owner workflow
+# LF1 USB enumeration on Windows
 
-**Review 2026-11-30:** No owner capture is established by this review. Normal-mode enumeration characterizes Windows-visible identity only; no firmware/key read or service-mode action is implied. Share redacted results with the project maintainer.
+The LF1 normal PC-mode measurement identified USB mass storage (04DA:2372). The measurements are Windows Plug and Play metadata. Raw USB descriptors were unavailable in that run. See the [recorded device observations](../docs/research-notes/34-firmware-access-and-comparison.md#device-observations).
 
-**Purpose:** record how Windows sees the LF1 over USB in its *normal* mode (Stage 0 of `findings/21`). **Read-only** — the script only reads properties Windows already has; it sends nothing to the camera, enters no service mode, and changes nothing. No admin rights needed.
+## Collect model-level metadata
 
-## Steps
-1. Charge the LF1 battery (so it won't power off mid-capture).
-2. Plug the LF1 into this Windows PC with its USB cable; power the camera on.
-3. If the camera asks for a USB mode, pick **PC / PictBridge(PTP)** *or* the **card-reader/storage** option — either is fine; just remember which.
-4. Open **Windows PowerShell** (Start → type "PowerShell"). No admin needed.
-5. Run the collector. If Windows blocks the script, allow it for this one run:
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File "<path>\collect_lf1_usb.ps1"
-   ```
-   (Replace `<path>` with the folder this file is in, e.g. the `env\` folder of the project.)
-6. It writes `lf1_usb_report_<timestamp>.txt` next to the script. **Copy that file into the project** at `findings/data/` and tell Claude.
+Connect the LF1 by USB and select its normal **PC** picture-transfer mode. From the repository root, run the scoped collector in PowerShell:
 
-## Optional (fuller detail, official Microsoft tool)
-For complete USB descriptors (config/interface/endpoints, like `lsusb -v`), Microsoft's **USBView** (`usbview.exe`, part of the Windows SDK/WDK "Debugging Tools for Windows") is a signed, read-only tool. Open it, select the LF1 in the tree, and File → Save. This is optional; the PowerShell report already captures the VID:PID, mode and device strings we need first.
+```powershell
+.\env\collect_lf1_usb.ps1 -Lf1PnpOnly
+```
 
-## What the report tells us (and what Claude will do with it)
-- The LF1's **VID:PID in this mode** (expected vendor `04da`; storage PID often the shared `2372`) and its **Product string** ("DMC-LF1").
-- Whether it enumerated as **PTP/imaging** or **mass-storage** (the mode).
-- This establishes the normal-mode baseline so that, *if* you later approve entering service mode, any new vendor-specific interface can be recognised by contrast. It does **not** by itself reveal any memory-read capability.
+The collector queries Windows for the LF1 USB parent and related storage node. It filters the visible fields and masks common instance identifier suffixes. Review any output before sharing it. WPD nodes associated with USB storage do not establish PTP support.
 
-## What this does NOT do
-No service mode, no camera commands, no card-content reading, no firmware access. It is purely "what USB device is this".
+The collector's default mode produces a broader local report that can include the computer name, full device instance IDs, unrelated devices, and local paths. Keep the full report private. Share only model-level fields needed to support a finding, such as the vendor and product IDs, interface class, and storage driver. Neither mode accesses card contents or reads camera firmware.

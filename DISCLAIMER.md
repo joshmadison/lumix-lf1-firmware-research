@@ -1,31 +1,9 @@
 # Disclaimer
 
-This project is **independent interoperability and educational research** carried out on camera
-hardware that the researcher owns. It is **not affiliated with, endorsed by, or connected to
-Panasonic** in any way. "Lumix" and "Panasonic" are trademarks of their respective owners and are
-used here only for identification.
+This is independent interoperability and educational research. Panasonic and Lumix are trademarks of their respective owners and are used to identify the equipment studied.
 
-## What this repository does NOT contain
+The tools analyze locally supplied files and can write separate derived outputs. The prototypes are for host-side analysis. No installable LF1 firmware is distributed.
 
-- ❌ No Panasonic firmware images (encrypted or decrypted).
-- ❌ No firmware decryption keys (we do not have any).
-- ❌ No exploit, jailbreak, or signature-bypass for any camera.
-- ❌ No device-specific data (serial numbers, calibration/ROM-backup dumps, USB captures).
+The [MIT License](LICENSE) governs original project material and provides it without warranty. Vendor firmware and extracted content remain subject to their owners' rights. Third-party projects have their own terms.
 
-The tools here are **read-only analysis utilities** and **prototypes**. They operate on firmware
-files that *you* supply and legally possess. Nothing in this repository decrypts the LF1, writes to a
-camera, or produces an installable image.
-
-## No warranty — and please don't brick your camera
-
-The material is provided "as is", without warranty of any kind (see [LICENSE](LICENSE)).
-Reverse-engineering, service modes, and any physical/USB interaction with a camera carry a real risk
-of **permanently damaging ("bricking") the device**, for which there may be **no recovery**. Anyone
-acting on this research does so **entirely at their own risk**. The authors accept no liability.
-
-## Copyright
-
-Firmware is copyrighted by its manufacturer and is distributed under a license agreement. This
-project does not redistribute firmware, firmware-derived code, or substantial extracted content.
-Research notes describe structure and behavior (facts), and the tooling lets others reproduce results
-against their **own** legally obtained files.
+Service operations that write or restore settings can alter camera calibration and may leave the camera in a persistent service state. Research here excludes flashing, authentication bypass, hardware modification, and restoration of edited calibration.

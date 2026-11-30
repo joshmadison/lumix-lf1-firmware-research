@@ -47,4 +47,20 @@ Thumbs.db
 
 # ---- explicitly KEEP synthetic test fixtures (they are fake, safe data) ----
 !tests/fixtures_synthetic/
-!tests/fixtures_synthetic/*
+!tests/fixtures_synthetic/SYNTHETIC_adjF.txt
+!tests/fixtures_synthetic/SYNTHETIC_userU.txt
+
+# Private research inputs and exports
+/private/
+/captures/
+/device-data/
+references/
+emu-build/
+*.reverse.json
+*.pcap
+*.pcapng
+*.usbpcap
+*.exe
+[Ll][Ff]1[FfUu].[Tt][Xx][Tt]
+*_[Uu][Ss][Bb]_*.json
+*_[Uu][Ss][Bb]_*.csv

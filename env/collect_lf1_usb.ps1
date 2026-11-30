@@ -95,6 +95,6 @@ else      { Out-Line "  (none)" }
 Out-Line ("`n" + ("=" * 70))
 Out-Line "Done. Report saved to: $outFile"
 Write-Host "`nReport written to: $outFile" -ForegroundColor Green
-Write-Host "Put this file in the LumixLF1Hack project (findings/data/) and tell Claude." -ForegroundColor Green
+Write-Host "Keep this report private. Share only manually reviewed model-level metadata." -ForegroundColor Green
 
 
