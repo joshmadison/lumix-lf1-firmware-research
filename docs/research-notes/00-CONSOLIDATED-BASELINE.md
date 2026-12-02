@@ -25,3 +25,6 @@ Historical research-workspace verification: 62 discovered tests, 61 pass, one sa
 Subsequent same-model comparisons, cross-model results, and device observations are summarized in [firmware access and comparative evidence](34-firmware-access-and-comparison.md). Verified access to readable LF1 program code remains the immediate milestone.
 
 Original inputs remain immutable. No flashing, update-authentication bypass, edited ROM BACKUP restore or hardware modification. External-source coverage and tool-support statements are dated research records, not a fresh web survey.
+
+## Update 2026-12-02 — service-USB interface observed
+The LF1 presents a vendor/service USB interface (`04DA:2370`, class FF/A0/B0) when powered on with `UP`+`LVF`, matching the modern-body service-interface signature (note 36). This is a reproduced, read-only observation. It establishes that a service interface exists; it does **not** establish that a decrypted-RAM read is possible — that would require undocumented vendor commands and is untested. [C for the interface; H for any memory-read capability]

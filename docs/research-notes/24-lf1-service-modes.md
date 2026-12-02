@@ -1,5 +1,7 @@
 # 24 — LF1 Service Modes, Diagnostics, ROM Backup & Read-Path Reality
 
+> **Update (2026-12-02, see note 36):** Direct observation supersedes part of section E. Powering on with `UP`+`LVF` puts the LF1 on a **vendor/service USB interface** (`04DA:2370`, class FF/A0/B0) — the same interface class the modern bodies use for a decrypted-RAM read. The manual's "USB = removable media / no PC needed for adjustments" describes normal operation and the adjustment workflow, not this service interface. Whether the interface permits a memory read is untested. <!--service-usb-correction-->
+
 Research status and confidence labels are summarized in the [evidence baseline](00-CONSOLIDATED-BASELINE.md).
 
 **Source:** DMC-LF1 Service Manual DSC1306020CE. Page-cited. **[C]** confirmed from the LF1 manual. This resolves the earlier service-mode questions with **LF1-specific** documentation (no cross-model guessing).
