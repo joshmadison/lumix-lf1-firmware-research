@@ -33,6 +33,7 @@ evidence and a confidence label: **[C]** confirmed for the named camera or tool 
 - [32 — Resource explorer](research-notes/32-resource-explorer.md) — TZ6 menu text and graphics directories.
 
 ## Hardware & service surface
+- [36 — The G97-style service-USB route does not apply to the LF1](research-notes/36-g97-service-usb-not-applicable.md) — why the modern-body decrypted-RAM-read entry does not transfer to the LF1 (no AF/AE Lock button; no documented USB service interface).
 - [24 — Service modes, diagnostics & ROM backup](research-notes/24-lf1-service-modes.md) — page-cited from the service manual; why no documented key-read path exists.
 
 ## Prototypes (decryption-independent)
