@@ -18,6 +18,7 @@ evidence and a confidence label: **[C]** confirmed for the named camera or tool 
 
 ## Encryption & decryption
 - [35 — `lumix-upd-toolkit` evaluation and LF1 applicability](research-notes/35-upd-mode2-toolkit-comparison.md) — reproduces the toolkit's UPD Mode 2 decode on a reference model and shows the LF1 is a newer generation it does not decode.
+- [39 — External confirmation of encMode=3 and a ready decryptor](research-notes/39-encmode3-external-confirmation.md) — an independent toolkit reaches the same container classification, identifies the 0x220 signature as ECDSA P-256, and already decrypts this generation once the 16-byte device key is supplied.
 - [03 — Encryption analysis](research-notes/03-encryption-analysis.md) — statistical evidence for protection and the limits of cipher identification.
 - [20 — Decryption investigation](research-notes/20-decryption-investigation.md) — the unmet success criterion, positive controls, and bounded negative results.
 
@@ -34,6 +35,7 @@ evidence and a confidence label: **[C]** confirmed for the named camera or tool 
 
 ## Hardware & service surface
 - [36 — A service-USB interface (PID 2370, class FF/A0/B0) is present on the LF1](research-notes/36-lf1-service-usb-interface.md) — `UP`+`LVF` puts the LF1 on a vendor/service USB interface matching the modern-body service interface; reproduced read-only observation, command protocol untested.
+- [38 — GX8 service-USB key recovery (external) and the MN103 read-path implication](research-notes/38-gx8-service-reproduction.md) — an independent GX8 reproduction demonstrates the full RAM-read key-recovery path on the same `2370` interface and the same 5-round AES, and reports that the same `0x40000000` / opcode-`0x70` reads work on the tested MN103 GM1/GM5 bodies but freeze the ARM GX8/GX9 — suggesting, untested, a different read path for the MN103-family LF1.
 - [24 — Service modes, diagnostics & ROM backup](research-notes/24-lf1-service-modes.md) — page-cited from the service manual; why no documented key-read path exists.
 
 ## Prototypes (decryption-independent)
