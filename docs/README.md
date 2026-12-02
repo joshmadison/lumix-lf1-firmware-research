@@ -40,6 +40,7 @@ evidence and a confidence label: **[C]** confirmed for the named camera or tool 
 - [33 — Film-sim engine & patch architecture](research-notes/33-filmsim-and-patch-architecture.md) — host-side rendering and a reversible reference file edit.
 
 ## Feasibility & what's open
+- [37 — Strategy: a service-USB decrypted-RAM route for the LF1](research-notes/37-service-usb-ram-strategy.md) — what transfers from the modern-body RAM-read work, what is LF1-unknown, and a safe, donor-body-gated plan.
 - [26 — Feasibility without decryption](research-notes/26-feasibility-without-decryption.md) — documented controls and unresolved implementation paths.
 - [08 — Open questions](research-notes/08-open-questions.md) — open technical questions.
 
